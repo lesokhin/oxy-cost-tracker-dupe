@@ -16,15 +16,27 @@ This file is the single source of truth for which threshold values matter and wh
 |---|---|---|---|---|---|---|
 | DAC capture cost (liquid solvent) | ~$450/tonne | $200/tonne (self-sustaining without large subsidies) | Falling | 🟢 Far | May 2026 | 4–6 capacity doublings at 15% LR |
 | DAC capture cost (liquid solvent) | ~$450/tonne | $150/tonne (self-financing with credits alone) | Falling | 🟢 Far | May 2026 | Would remove policy dependency |
-| 45Q DAC credit | $180/tonne | $130/tonne (forces full reliance on corporate offtake) | Politically variable | 🟡 Approaching | 2026-05-03 | No legislative change since Apr 2026; real value eroding (inflation indexing starts 2028) |
-| 45Q DAC credit | $180/tonne | $85/tonne (model structurally loss-making at STRATOS cost) | Politically variable | 🟡 Approaching | 2026-05-03 | EPA subpart RR still pending final rule; Notice 2026-1 June 10 trigger date |
-| Permian LOE | $7.77/BOE (Q4 2025); Q1 2026 lower per 8-K | $7.00/BOE (automation floor) | Falling | 🔴 Near | 2026-05-03 | 11% above floor; ~2 quarters to threshold at current rate |
-| WTI crude price | $71.93/bbl (Q1 2026 avg); ~$100 spot (supply shock) | $50/bbl (upstream FCF insufficient to fund LCV) | Variable | 🟢 Far | 2026-05-03 | Supply shock from Iran conflict; Q1 avg is baseline; geopolitical spike may revert |
-| WTI crude price | $71.93/bbl (Q1 2026 avg); ~$100 spot (supply shock) | $40/bbl (below Permian breakeven; operations stressed) | Variable | 🟢 Far | 2026-05-03 | Both thresholds well clear at Q1 average |
-| Solar LCOE (utility-scale US) | ~$58–60/MWh | $30/MWh (DAC energy cost drops to ~$80/tonne — removes as binding constraint) | Flat/rising near-term | 🟡 Approaching | 2026-05-03 | Trend reversed: LBNL 2025 +13% YoY in 2024; tariffs +4% in 2025. Timeline extended to 2030–2033+. |
+| 45Q DAC credit | $180/tonne | $130/tonne (forces full reliance on corporate offtake) | Politically variable | 🟡 Approaching | May 2026 | Legislative proposals circulating at $36–130 range |
+| 45Q DAC credit | $180/tonne | $85/tonne (model structurally loss-making at STRATOS cost) | Politically variable | 🟡 Approaching | May 2026 | Below this, EOR revenue alone cannot bridge gap |
+| Permian LOE | $8.55/BOE | $7.00/BOE (automation floor) | Falling | 🟡 Approaching | May 2026 | 18–24 months to floor at current trajectory |
+| WTI crude price | ~$65/bbl | $50/bbl (upstream FCF insufficient to fund LCV) | Variable | 🟢 Far | May 2026 | Monitor quarterly vs. Oxy FCF guidance |
+| WTI crude price | ~$65/bbl | $40/bbl (below Permian breakeven; operations stressed) | Variable | 🟢 Far | May 2026 | Strip pricing and OPEC+ signals |
+| Solar LCOE (utility-scale US) | ~$60/MWh | $30/MWh (DAC energy cost drops to ~$80/tonne — removes as binding constraint) | Falling | 🟡 Approaching | May 2026 | ~2028–2030 projected; key for Plant 3+ economics |
 | DAC Plant 2 capex | Unknown | <$900M (implies >30% LR on capex — upside scenario) | Pending | ⚫ No data | Pending FID | Single most important near-term data point |
-| Carbon credit pricing (DAC-quality) | ~$250–350/tonne (corporate offtake) | $200/tonne (minimum viable without full 45Q) | Variable | 🟡 Approaching | 2026-05-03 | Microsoft paused new purchases (Apr 2026); existing 1PointFive deal intact; new pipeline at risk |
+| Carbon credit pricing (DAC-quality) | ~$250–350/tonne (corporate offtake) | $200/tonne (minimum viable without full 45Q) | Variable | 🟡 Approaching | May 2026 | VCM depth and corporate demand signals |
 | DAC energy intensity | ~2,650 kWh/tonne | ~1,800 kWh/tonne (Holocene target; removes physical floor) | Potentially step-change | 🟢 Far | May 2026 | No public data on Holocene performance yet |
+
+## Operating model readiness summary
+
+For thresholds with associated configurations, current readiness of the required operating model transition:
+
+| Threshold | Configuration | OM Readiness | Lead time needed | Start now? |
+|---|---|---|---|---|
+| DAC <$200/tonne | Industrial CO2 supplier | Not started | 18–24 months | No — threshold ~2032–2037; begin commercial relationship-building ~2029 |
+| Solar <$30/MWh | Datacenter colocation | Not started | 24–30 months | **Yes — threshold ~2028; transition must start 2026** |
+| Plant 2 >30% LR | Technology licensor | Not started | 12–18 months post-FID | Wait for FID data; start immediately after if LR confirmed |
+| 45Q <$130/tonne | EOR pivot | Partially in place | 3–6 months | **Yes — contract review should be underway now** |
+| LOE $7/BOE | Autonomous ops licensing | Not started | 18–24 months | **Yes — threshold ~18–24 months; productization must start now** |
 
 ---
 

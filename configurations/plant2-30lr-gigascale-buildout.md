@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** DAC Plant 2 capex (vs. STRATOS)
 **Threshold value:** Plant 2 capex implies >30% learning rate on capex per doubling
-**Current proximity:** ⚫ No data — FID slipped; Q4 2025 earnings (Feb 2026): "timing is not yet set"; previously guided mid-2026; still in pre-FEED as of April 2026
+**Current proximity:** ⚫ No data — FID pending
 
 ## The cost assumption that breaks
 At a 15% learning rate (base case), DAC plant construction costs fall slowly enough that each new plant still requires significant subsidy to justify. At a 30%+ learning rate, the cost reduction per plant is steep enough that the 5th or 6th plant is being built at a cost where private capital — not government grants — is the primary funding source. The assumption that breaks is "each DAC plant requires the same subsidy structure as the last one."
@@ -46,7 +46,31 @@ This is highly conditional on Plant 2 data. If the learning rate is 30%+, this i
 
 The Plant 2 capex number is therefore not just a financial data point — it is the decision gate for whether this configuration is worth developing.
 
+## Operating model delta
+
+### Capabilities to build or acquire
+
+| Capability | Build / Acquire / Partner | Lead time | Status |
+|---|---|---|---|
+| Technology licensing legal and commercial framework | Build (IP counsel + licensing team) | 6–9 months | Not started |
+| EPC contractor management (external projects) | Build (project controls, owner's engineer function) | 12–18 months | Not started |
+| Multi-tenant O&M operations model | Build (separate from Oxy's internal ops) | 12 months | Not started |
+| Project finance advisory and structuring | Partner (investment bank / infrastructure advisor) | 6 months | Not started |
+| Third-party operator training and certification | Build (knowledge transfer program) | 12 months | Not started |
+| IP protection and trade secret management | Build (legal + security protocols) | 6 months | Not started |
+
+### Capabilities to unwind or redeploy
+The current model has Oxy bearing 100% of project equity and operating risk for every plant. The licensing model requires Oxy to be comfortable with external operators running its technology — a significant cultural shift for an organization where operational control is deeply embedded. Some of the internal project development team transitions to managing external developers rather than developing directly. The distinction between "Oxy's plant" and "a plant using Oxy's technology" needs to become organizationally real.
+
+### Transition timeline
+**Minimum lead time before threshold:** 12–18 months after Plant 2 FID. The licensing framework and EPC management capability can be built in parallel with Plant 2 construction — if Plant 2 FID confirms a high learning rate, Oxy has roughly 2–3 years before Plant 3 is needed to have the platform model ready. That is sufficient time if the decision is made promptly after Plant 2 FID.
+**Operating model readiness:** Not started — correctly so, since the trigger data (Plant 2 learning rate) does not yet exist
+**Critical path item:** The decision by Oxy leadership to position 1PointFive as a technology platform rather than a wholly-owned operator. This is a strategic identity decision that precedes any organizational build. It determines whether the licensing framework is built at all.
+
+### The readiness gap
+This is the one configuration where waiting for the trigger data before starting the operating model build is the right posture — unlike the datacenter colocation configuration where lead time is tight. Plant 2 FID will provide the learning rate data; if it confirms >30% LR, Oxy has 2–3 years to build the platform model before the licensing opportunity closes. Start the operating model transition immediately after a favorable Plant 2 FID announcement, not before.
+
 ---
 *Created: May 2026*
-*Last updated: 2026-05-03*
-*Triggered by: Pre-emptive — Plant 2 FID not yet announced; FID timeline has slipped from mid-2026 guidance*
+*Last updated: May 2026*
+*Triggered by: Pre-emptive — Plant 2 FID not yet announced*

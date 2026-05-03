@@ -18,16 +18,21 @@ If no argument is given, defaults to `all`.
 ## Steps
 
 ### If a specific threshold is given:
-1. Open `framework/thresholds.md` and read the configuration implications for this threshold
+1. Open `framework/thresholds.md` and read the configuration implications and operating model readiness summary for this threshold
 2. Open `configurations/README.md` and find all existing configurations linked to this threshold
-3. For each existing configuration file: read it, assess whether the analysis is still current given the latest data in the relevant factor files, note any updates needed
+3. For each existing configuration file: read it, assess whether the analysis is still current given the latest data in the relevant factor files, note any updates needed — including whether the operating model readiness status has changed
 4. Ask: **are there configurations for this threshold that don't exist yet?** Apply the test: what combination of Oxy's assets, labor, and capital becomes viable that was not viable before? Consider:
    - Which of Oxy's existing assets gain new value at this threshold?
    - Which new asset combinations become economically rational?
    - Which competitors are newly disadvantaged at this cost level?
    - What does a new entrant *without* Oxy's asset base fail to replicate?
-5. For any new configuration identified: create a new file in `configurations/` using `configurations/_template.md`. Name it `[threshold-code]-[short-name].md`.
-6. Update `configurations/README.md` index with any new files
+5. For any new configuration identified: create a new file in `configurations/` using `configurations/_template.md`. Name it `[threshold-code]-[short-name].md`. **The operating model delta section is required — do not leave it blank.**
+6. For each configuration (new or existing), assess the operating model readiness question: **given current threshold proximity, should Oxy already be building the required operating model?** Use this test:
+   - If minimum lead time ≥ time to threshold crossing: the transition should already be underway
+   - If minimum lead time < time to threshold crossing: note when the transition should start
+   - Flag any configuration where the threshold is 🟡 Approaching or 🔴 Near but operating model readiness is "Not started"
+7. Update `configurations/README.md` index with any new files
+8. Update the operating model readiness summary table in `framework/thresholds.md`
 
 ### If `all` is given:
 1. Run through each tracked threshold in `framework/thresholds.md`

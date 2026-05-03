@@ -57,9 +57,32 @@ The 1,600-mile pipeline network is the hard-to-replicate asset. Industrial gas c
 The configuration breaks if: (a) byproduct CO2 supply expands significantly (reducing industrial buyer willingness to pay premium), (b) industrial customers develop internal carbon capture rather than buying merchant CO2, or (c) the 45Q credit is eliminated before DAC cost reaches industrial parity, removing the sequestration revenue backstop that subsidizes the transition period.
 
 ## Judgment call
-This is a genuine configuration change, not an efficiency gain, because it depends on Oxy's pipeline network — a structural asset competitors cannot replicate on any near-term timeline. The moat is the distribution infrastructure, not the DAC technology itself. A competitor with better DAC technology but no pipeline network cannot serve dispersed industrial CO2 buyers cost-effectively. Oxy's technology is the production asset; the pipeline is the competitive advantage.
+The moat is the distribution infrastructure, not the DAC technology itself. A competitor with better DAC technology but no pipeline network cannot serve dispersed industrial CO2 buyers cost-effectively. Oxy's technology is the production asset; the pipeline is the competitive advantage.
 
 The fragility is timing: this configuration requires DAC cost to fall while 45Q credit survives, a simultaneous condition that is not guaranteed.
+
+## Operating model delta
+
+### Capabilities to build or acquire
+
+| Capability | Build / Acquire / Partner | Lead time | Status |
+|---|---|---|---|
+| Industrial CO2 sales and contracting | Build (new commercial function) | 12–18 months | Not started |
+| CO2 quality certification for food/beverage grade | Partner (third-party certifier) | 6–12 months | Not started |
+| CO2 liquefaction and compression at pipeline termini | Build (capital project) | 18–24 months | Not started |
+| Industrial customer logistics and scheduling | Build (operations function) | 12 months | Not started |
+| Offtake contract legal and pricing frameworks | Build (legal/commercial) | 6 months | Not started |
+
+### Capabilities to unwind or redeploy
+The sequestration operations team partially shifts focus: instead of maximizing volumes injected into Class VI wells, they balance flows between industrial delivery and sequestration based on relative economics. The carbon credit sales function (currently selling to corporate voluntary buyers) expands to include industrial commodity buyers — a different customer type with different purchasing criteria (price and reliability over certification premium).
+
+### Transition timeline
+**Minimum lead time before threshold:** 18–24 months. Liquefaction infrastructure is the long-lead item — it requires permitting, engineering, and construction that cannot be compressed. Commercial and legal functions can be stood up in 6–12 months but need the physical infrastructure to follow.
+**Operating model readiness:** Not started
+**Critical path item:** Capital decision to build liquefaction capacity at Permian pipeline termini. This is an irreversible commitment that must be made before industrial customers will sign supply contracts, and before contracts are signed there is no revenue to justify the capex. Classic chicken-and-egg requiring Oxy to move first.
+
+### The readiness gap
+DAC cost is currently $450/tonne — roughly 4–6 capacity doublings from the $200/tonne threshold. At current deployment pace that is approximately 2032–2037, providing 6–11 years of lead time. The operating model transition is not urgent today. However, the commercial relationship-building with industrial CO2 buyers (qualifying Oxy as a supplier, understanding their specs and reliability requirements) should begin 2–3 years before the threshold to ensure contracts are ready to sign when economics arrive. That clock should start around 2029.
 
 ---
 *Created: May 2026*

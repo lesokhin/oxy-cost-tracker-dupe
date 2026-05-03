@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** Solar LCOE (utility-scale US)
 **Threshold value:** <$30/MWh
-**Current proximity:** 🟡 Approaching ($58–60/MWh as of 2025; timeline revised to 2030–2033+ — trend reversed in 2024–2025 due to financing costs and tariffs)
+**Current proximity:** 🟡 Approaching ($60/MWh today; projected 2028–2030)
 
 ## The cost assumption that breaks
 Data center operators (Microsoft, Google, Amazon, Meta) face two simultaneous and growing constraints: they need massive quantities of low-cost, reliable power, and they need verified carbon removal to meet net-zero commitments. Currently these are purchased separately — power from utilities or PPAs, carbon credits from offset markets. The assumption that these must be separate purchases breaks when a single provider can offer both from the same physical infrastructure at a cost point that beats the sum of the two separate purchases.
@@ -52,9 +52,9 @@ Oxy is the only entity with both (a) proprietary DAC technology and project deve
 
 | Dependency | Solid / Fragile | Reason |
 |---|---|---|
-| Solar LCOE reaches <$30/MWh | Mixed | Trend reversed in 2024–2025 (financing costs, tariffs); now 2030–2033+ timeline; directionally likely but timing extended |
+| Solar LCOE reaches <$30/MWh | Solid | Directionally certain; timing uncertain (2028–2030 projected) |
 | Holocene energy intensity reduction (<1,800 kWh/tonne) | Fragile | No public performance data; critical for cost economics |
-| Hyperscaler demand for long-term contracted DAC removal | Mixed | Microsoft paused new carbon removal purchases April 2026 (data center emissions +23.4% YoY; recalibrating); existing 1PointFive deal intact but new pipeline at risk; structural demand thesis intact but near-term demand signal weakened |
+| Hyperscaler demand for long-term contracted DAC removal | Solid | All major hyperscalers have public removal commitments; demand is structural |
 | Data center siting near viable CO2 sequestration geology | Mixed | Texas (good geology) and Virginia (data center hub, poor local geology) are the key test cases |
 | 45Q credit survives to supplement carbon revenue | Fragile | Policy risk; configuration is viable without 45Q if DAC cost falls below $150/tonne |
 | Waste heat integration feasible at data center design | Fragile | Requires engineering validation; could reduce thermal energy requirements by 20–30% |
@@ -72,7 +72,33 @@ This is a genuine new configuration because it assembles two capabilities — so
 
 The timing dependency on solar reaching $30/MWh is the key variable. If that happens in 2028 as projected, and Holocene chemistry delivers on energy intensity, Oxy has a 2–3 year window before competitors can assemble comparable capabilities. That window is the configuration's durability.
 
+## Operating model delta
+
+### Capabilities to build or acquire
+
+| Capability | Build / Acquire / Partner | Lead time | Status |
+|---|---|---|---|
+| Hyperscaler enterprise sales and BD | Build (senior hires from infrastructure / cloud sector) | 12–18 months | Not started |
+| Data center siting and co-location engineering | Build / Partner (data center design firms) | 12 months | Not started |
+| Thermal integration engineering (waste heat → DAC) | Build (R&D + engineering) | 18–24 months | Not started |
+| Project finance for off-balance-sheet DAC-solar assets | Build (structured finance team) | 12 months | Not started |
+| Long-term infrastructure contract legal framework | Build (specialist counsel) | 6 months | Not started |
+| Class VI permitting near data center corridors (Virginia, Arizona) | Partner (local geological consultants) | 24–36 months | Not started |
+
+### Capabilities to unwind or redeploy
+The voluntary carbon market sales function — currently selling DAC credits bilaterally to corporate buyers — partially shifts to selling bundled infrastructure contracts to hyperscalers. These are different sales motions: VCM sales are relatively short-cycle, relationship-driven, and credit-focused; infrastructure contracts are 12–18 month sales cycles, facilities-team-driven, and reliability-focused. Some personnel will transition; others will not.
+
+DAC plant siting criteria expand beyond Permian Basin geology. The current site selection model optimizes for CO2 storage geology, solar irradiance, and water availability in West Texas. The colocation model adds a new constraint: proximity to hyperscaler campus clusters (Northern Virginia, Phoenix AZ, central Iowa, central Texas). These geographies have different geology, different solar profiles, and different regulatory environments for Class VI permitting. A new siting playbook is required.
+
+### Transition timeline
+**Minimum lead time before threshold:** 24–30 months. Class VI permitting outside the Permian Basin is the long-lead item — regulators in Virginia and Arizona have less experience with geological CO2 sequestration than Texas, making permitting timelines less predictable. Hyperscaler sales cycles run 12–18 months from first contact to signed contract. Both must complete before a plant can be financed and constructed.
+**Operating model readiness:** Not started
+**Critical path item:** Class VI permit secured in at least one non-Permian data center geography. Without this, Oxy cannot credibly offer the configuration to hyperscalers — they need confirmed sequestration before committing to a 15-year contract.
+
+### The readiness gap
+Solar is projected to reach $30/MWh around 2028 — approximately 24 months from now. The minimum lead time is 24–30 months. **This threshold is approaching fast enough that the operating model transition should start now.** Specifically: Class VI permitting applications in Virginia or Arizona should be filed in 2026; hyperscaler BD conversations should begin in 2026 to map requirements before contracts are needed. If Oxy waits until solar hits $30/MWh to start building the operating model, it will be 2–3 years late to a window that may last only 2–3 years before competitors assemble comparable capabilities.
+
 ---
 *Created: May 2026*
-*Last updated: 2026-05-03*
-*Triggered by: Pre-emptive — solar $30/MWh threshold not yet crossed; timeline extended to 2030–2033+*
+*Last updated: May 2026*
+*Triggered by: Pre-emptive — solar $30/MWh threshold not yet crossed*

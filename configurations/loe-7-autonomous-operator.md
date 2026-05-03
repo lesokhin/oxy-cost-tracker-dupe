@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** Permian LOE
 **Threshold value:** Oxy LOE reaches $7.00/BOE (automation floor)
-**Current proximity:** 🔴 Near ($7.77/BOE as of Q4 2025; Q1 2026 reported qualitatively even lower; ~2 quarters to floor at current rate)
+**Current proximity:** 🟡 Approaching ($8.11/BOE today)
 
 ## The cost assumption that breaks
 Oxy's automation program (Nexus, route-less operations, autonomous artificial lift, predictive maintenance) was built as internal infrastructure to reduce its own LOE. The assumption that it is *only* valuable internally breaks when: (a) the system is mature enough that it requires minimal ongoing engineering to operate, (b) the LOE floor is reached internally (so marginal return from further internal deployment is low), and (c) the gap between Oxy's LOE and the Permian Basin average is large enough that other operators have significant willingness to pay for access to the same capability.
@@ -49,7 +49,7 @@ Two reasons. First, Nexus was not mature enough — it was still being built and
 
 | Dependency | Solid / Fragile | Reason |
 |---|---|---|
-| Oxy LOE reaches $7/BOE (validating the system's ceiling) | Solid | ~2 quarters at current trajectory (Q4 2025: $7.77/BOE; Q1 2026 qualitatively lower) |
+| Oxy LOE reaches $7/BOE (validating the system's ceiling) | Solid | 18–24 months at current trajectory |
 | Mid-sized Permian operators have persistent LOE problem | Solid | Service cost inflation, labor availability, and well density make this structural |
 | Nexus is productizable (multi-tenant, external API, documented) | Fragile | Internal tools require significant engineering to productize for external sale |
 | Oxy management willing to commercialize internal IP | Fragile | Cultural and strategic question; some operators view operational IP as a competitive asset not to share |
@@ -66,7 +66,31 @@ This is a genuine configuration but a culturally difficult one for an E&P compan
 
 The financial case is strong. The organizational case is the real constraint. Worth flagging as a configuration that requires a strategic decision, not just threshold conditions.
 
+## Operating model delta
+
+### Capabilities to build or acquire
+
+| Capability | Build / Acquire / Partner | Lead time | Status |
+|---|---|---|---|
+| Nexus productization (multi-tenant, external API, documentation) | Build (software engineering) | 18–24 months | Not started |
+| External customer support and success function | Build | 12 months | Not started |
+| SaaS or gain-share commercial and legal framework | Build (legal + product commercial) | 6 months | Not started |
+| Data isolation and security architecture | Build (security engineering) | 12 months | Not started |
+| Sales and marketing for Permian operator segment | Build (industry BD hires) | 12 months | Not started |
+| Implementation and onboarding team | Build | 6–9 months | Not started |
+
+### Capabilities to unwind or redeploy
+Nothing is unwound — this configuration adds a revenue line without replacing any existing capability. The internal Nexus engineering team takes on a dual mandate: continue improving the internal product while productizing it for external sale. This creates resource tension that must be managed explicitly — product velocity for external customers and internal operational requirements will sometimes conflict. An organizational separation between "internal operations technology" and "commercial product" becomes necessary once external customers are live.
+
+### Transition timeline
+**Minimum lead time before threshold:** 18–24 months. Productizing an internal tool for external sale is a known hard problem in software: the multi-tenant architecture, security isolation, external API design, documentation, and support infrastructure represent roughly the same engineering effort as the original build. This is not a matter of flipping a switch on Nexus — it is a parallel software project.
+**Operating model readiness:** Not started
+**Critical path item:** The strategic decision by Oxy leadership to invest in productization. Without an explicit budget allocation and an engineering team assigned to the external product, this configuration cannot start regardless of where LOE lands. The LOE threshold and the productization investment decision are independent — Oxy could reach $7/BOE and still be years away from a launchable product if productization never starts.
+
+### The readiness gap
+LOE is at $8.11/BOE and approaching the $7/BOE floor within 18–24 months. The productization lead time is also 18–24 months. **These two clocks are running in parallel, which means the productization investment decision needs to be made now if Oxy wants to be in market when the automation floor is reached.** If the decision is deferred until LOE hits $7, Oxy will be 18–24 months late — and will have demonstrated to competitors that the capability is real without yet being able to monetize it. The window between "floor reached" and "competitors notice and respond" is the monetization window, and it requires the product to already exist.
+
 ---
 *Created: May 2026*
-*Last updated: 2026-05-03*
-*Triggered by: Pre-emptive — LOE $7/BOE threshold not yet crossed; now 🔴 Near at $7.77/BOE*
+*Last updated: May 2026*
+*Triggered by: Pre-emptive — LOE $7/BOE threshold not yet crossed*

@@ -49,6 +49,28 @@ Configuration breaks if both 45Q is cut severely *and* oil falls below $50/bbl s
 ## Judgment call
 This is not a new configuration in the entrepreneurial sense — it is a defensive reconfiguration within Oxy's existing asset base. It does not create a new competitive advantage; it preserves Oxy's existing advantage (EOR moat) when the policy support for the new advantage (DAC) is reduced. Its value is as a floor, not a ceiling. The real strategic implication is that Oxy should monitor 45Q legislative risk closely and be prepared to redirect STRATOS CO2 to EOR quickly — which the pipeline infrastructure already enables.
 
+## Operating model delta
+
+### Capabilities to build or acquire
+
+| Capability | Build / Acquire / Partner | Lead time | Status |
+|---|---|---|---|
+| CO2 flow routing flexibility (sequestration ↔ EOR switching) | Build (pipeline control systems) | 6–9 months | Partially in place |
+| EOR well inventory expansion for additional CO2 volumes | Build (capital program acceleration) | 12–18 months | Ongoing |
+| CO2 volume forecasting integrated with EOR scheduling | Build (operations planning) | 6 months | Not started |
+| Offtake contract renegotiation capability | Build (legal / commercial) | 3–6 months | Not started |
+
+### Capabilities to unwind or redeploy
+The pure sequestration operations — Class VI injection well management, MRV reporting for geological storage credits — reduce in scope. Staff and operating budget redeploy toward EOR field operations. The carbon credit sales function (selling removal credits to corporate buyers) contracts significantly; some personnel shift to oil marketing and EOR commercial roles.
+
+### Transition timeline
+**Minimum lead time before threshold:** 3–6 months. This is the fastest-executing configuration in the portfolio because it uses existing assets and existing operational capabilities. The pipeline already connects STRATOS to EOR fields. The primary lead time is contract renegotiation with existing corporate offtake buyers — those agreements have termination and modification clauses that must be navigated before CO2 volumes can be redirected.
+**Operating model readiness:** Partially in place — the physical infrastructure (pipelines, EOR wells) is already operational; the commercial and legal framework for the pivot is not
+**Critical path item:** Legal review of existing corporate offtake contracts to understand modification rights and penalty structures. This is a 60-day task that should be completed now as a contingency measure, regardless of whether 45Q is cut.
+
+### The readiness gap
+Unlike the growth configurations, this one requires minimal new capability. The physical pivot can be executed within weeks once the decision is made. The 3–6 month lead time is almost entirely legal and commercial (renegotiating contracts) rather than operational. Given that 45Q legislative proposals in the $36–130 range are actively circulating, Oxy should already have the contract review underway and a playbook prepared for rapid execution if a cut is enacted. The threshold is 🟡 Approaching — the operating model preparation should already be in progress.
+
 ---
 *Created: May 2026*
 *Last updated: May 2026*
