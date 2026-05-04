@@ -67,11 +67,20 @@ Generate a MARP presentation for Oxy executives connecting the business operatin
 THEME AND LAYOUT
 - Use MARP theme: `gaia` with `class: invert` on most slides
 - Accent color: `#E8A020` (Oxy amber) for headings and table headers
-- Font size: 28px body, 42px H1, 34px H2
+- Font size: 20px body, 36px H1, 28px H2
 - Paginate: true
 
 CONTENT RULES — strictly enforced
-- Maximum 5 lines of text per slide body (not counting the heading)
+- Budget content by RENDERED LINE COUNT, not sentence or paragraph count.
+  MARP gaia/invert at 1280×720 provides ~18 visual lines of body space at 20px.
+  Full-width slides: ~90 characters per visual line.
+  Two-column slides: ~40 characters per visual line per column — text wraps twice as fast.
+  Count rendered lines before writing. Every line over 18 will be cut off.
+- Hard limit: 4 paragraphs per slide body on text-only slides. Each paragraph max 2 sentences.
+- Table slides with intro text: maximum 1 sentence of intro (≤90 chars). No post-table footer text —
+  move any concluding point into the slide heading or a follow-on slide.
+- Two-column slides: maximum 5 short sentences per column (each ≤60 chars before natural wrap).
+  If a column needs more, split the slide.
 - No bullet points anywhere in the deck — use short declarative sentences, tables, or two-column layouts
 - Every slide heading states the point, not the topic
   ✓ "Three transitions must start now"
@@ -109,15 +118,15 @@ paginate: true
 style: |
   section {
     font-family: 'Segoe UI', Arial, sans-serif;
-    font-size: 28px;
+    font-size: 20px;
   }
-  h1 { color: #E8A020; font-size: 42px; }
-  h2 { color: #E8A020; font-size: 34px;
+  h1 { color: #E8A020; font-size: 36px; }
+  h2 { color: #E8A020; font-size: 28px;
        border-bottom: 2px solid #E8A020;
-       padding-bottom: 8px; }
-  table { font-size: 22px; width: 100%; }
-  th { background: #E8A020; color: #000; padding: 6px 12px; }
-  td { padding: 6px 12px; }
+       padding-bottom: 6px; }
+  table { font-size: 16px; width: 100%; }
+  th { background: #E8A020; color: #000; padding: 4px 10px; }
+  td { padding: 4px 10px; }
   .cols { display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 2rem;

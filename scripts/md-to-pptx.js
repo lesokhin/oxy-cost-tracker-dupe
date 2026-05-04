@@ -332,8 +332,16 @@ function addContentSlide(pres, slide, index, total) {
   // Table slide
   else if (slide.tableData && slide.tableData.length > 1) {
     if (slide.plainBody && !slide.plainBody.match(/\|/)) {
-      // Stack: intro text above, table below
-      const introH = 0.55;
+      // Stack: intro text above, table below.
+      // Estimate intro height dynamically: count non-empty lines, estimate wrapping.
+      // bodyW ≈ 9 inches; at T.bodySize pt, roughly (bodyW * 72 / T.bodySize * 1.4) chars/line.
+      const charsPerLine = Math.floor((bodyW * 72 / T.bodySize) * 1.4);
+      const introTextLines = slide.plainBody.split("\n").filter(l => l.trim().length > 0);
+      const wrappedLines = introTextLines.reduce((sum, line) => {
+        return sum + Math.max(1, Math.ceil(stripMd(line).length / charsPerLine));
+      }, 0);
+      const lineH = (T.bodySize * 1.4) / 72;  // inches per line at current font + leading
+      const introH = Math.min(wrappedLines * lineH + 0.12, bodyH * 0.35);
       addBodyText(s, slide.plainBody, T.margin, bodyTop, bodyW, introH);
       addTable(s, slide.tableData, T.margin, bodyTop + introH + 0.08, bodyW, bodyH - introH - 0.08);
     } else {
@@ -424,8 +432,6 @@ function addTable(slide, rows, x, y, w, h) {
     x, y, w, h,
     colW,
     border: { type: "solid", pt: 0.5, color: T.tableBorder },
-    autoPage:    true,
-    autoPageRepeatHeader: true,
   });
 }
 
