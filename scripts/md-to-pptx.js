@@ -160,7 +160,7 @@ function extractDivContent(html, index) {
   let depth = 0, start = -1;
   for (let i = 0; i < html.length; i++) {
     if (html.slice(i, i + 4) === "<div") { if (depth === 0) start = i; depth++; }
-    if (html.slice(i, i + 6) === "</div") {
+    if (html.slice(i, i + 6) === "</div>") {
       depth--;
       if (depth === 0 && start !== -1) {
         divs.push(html.slice(start, i + 6).replace(/<\/?div[^>]*>/g, "").trim());
@@ -394,7 +394,26 @@ function addTable(slide, rows, x, y, w, h) {
   const header   = rows[0];
   const dataRows = rows.slice(1);
   const colCount = header.length;
-  const colW     = Array(colCount).fill(w / colCount);
+
+  // Content-aware column widths: proportion based on max cell content length per column
+  const maxLens = header.map((_, ci) => {
+    const hLen = stripMd(header[ci]).length;
+    const dMax = dataRows.reduce(
+      (mx, row) => Math.max(mx, stripMd(row[ci] || "").length), 0
+    );
+    return Math.max(hLen, dMax, 4);
+  });
+  const totalLen = maxLens.reduce((a, b) => a + b, 0);
+  const minW = 0.5;
+  let colW = maxLens.map(len => Math.max(minW, (len / totalLen) * w));
+  const colSum = colW.reduce((a, b) => a + b, 0);
+  colW = colW.map(c => (c / colSum) * w);
+
+  // Smaller font for large tables to prevent row-height overflow
+  const isLargeTable = rows.length > 9;
+  const hFontSz = isLargeTable ? 11 : T.tableHead;
+  const bFontSz = isLargeTable ? 10 : T.tableBody;
+  const cellMargin = isLargeTable ? [3, 6, 3, 6] : [4, 6, 4, 6];
 
   const tableRows = [
     // Header row
@@ -402,13 +421,13 @@ function addTable(slide, rows, x, y, w, h) {
       text: stripMd(cell),
       options: {
         bold:     true,
-        fontSize: T.tableHead,
+        fontSize: hFontSz,
         fontFace: T.fontHead,
         color:    T.tableHeaderFg,
         fill:     { color: T.tableHeader },
         align:    "center",
         valign:   "middle",
-        margin:   [4, 6, 4, 6],
+        margin:   cellMargin,
       },
     })),
     // Data rows
@@ -416,13 +435,13 @@ function addTable(slide, rows, x, y, w, h) {
       row.map(cell => ({
         text: stripMd(cell),
         options: {
-          fontSize: T.tableBody,
+          fontSize: bFontSz,
           fontFace: T.fontBody,
           color:    T.bodyText,
           fill:     { color: ri % 2 === 0 ? T.tableRow1 : T.tableRow2 },
           align:    "left",
           valign:   "middle",
-          margin:   [4, 6, 4, 6],
+          margin:   cellMargin,
         },
       }))
     ),
