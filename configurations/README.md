@@ -23,11 +23,13 @@ Examples:
 | File | Trigger threshold | Proximity | Configuration summary | Last updated |
 |---|---|---|---|---|
 | `dac-200-industrial-co2-supplier.md` | DAC cost <$200/tonne | 🟢 Far | Oxy as merchant CO2 supplier to industrial emitters via pipeline network | May 2026 |
-| `dac-150-policy-independent-scaler.md` | DAC cost <$150/tonne | 🟢 Far | Self-financing DAC: VCM-independent, permit-limited scaler | 2026-05-03 |
-| `solar-30-datacenter-colocation.md` | Solar LCOE <$30/MWh | 🟡 Appr. | Behind-the-meter power + carbon removal bundle for hyperscalers — timeline extended to 2030–2033+ | 2026-05-03 |
+| `dac-150-policy-independent-scaler.md` | DAC cost <$150/tonne | 🟢 Far | Self-financing DAC: VCM-independent, permit-limited scaler — margin calculation updated for real 45Q value | 2026-05-03 |
+| `solar-30-datacenter-colocation.md` | Solar LCOE <$30/MWh | 🟡 Appr. | Behind-the-meter power + carbon removal bundle for hyperscalers — timeline revised to 2032–2035+; urgency reduced | 2026-05-03 |
 | `45q-cut-eor-pivot.md` | 45Q drops below $130/tonne | 🟡 Appr. | Retreat to CO2-EOR as primary carbon revenue; pause pure sequestration | May 2026 |
 | `45q-85-lcv-triage-and-option-preservation.md` | 45Q drops below $85/tonne | 🟡 Appr. | LCV triage: minimum viable operations, option preservation, Permian subsidy | 2026-05-03 |
-| `loe-7-autonomous-operator.md` | Permian LOE reaches $7/BOE | 🔴 Near | License "ruthless operations" stack to other Permian operators — threshold imminent | 2026-05-03 |
-| `plant2-30lr-gigascale-buildout.md` | Plant 2 capex implies >30% LR | ⚫ No data | Accelerated DAC plant rollout as standalone infrastructure licensing business — FID slipped | 2026-05-03 |
+| `carbon-200-compliance-market-pivot.md` | Carbon credit pricing <$200/tonne | 🟡 Appr. | Pivot from VCM bilateral deals to CORSIA aviation compliance and sovereign purchasing — Microsoft pause is leading indicator | 2026-05-03 |
+| `loe-7-autonomous-operator.md` | Permian LOE reaches $7/BOE | 🔴 Near | License "ruthless operations" stack to other Permian operators — proximity updated to Near | 2026-05-03 |
+| `plant2-30lr-gigascale-buildout.md` | Plant 2 capex implies >30% LR | ⚫ No data | Accelerated DAC plant rollout as standalone infrastructure licensing business — DOE grant restored; FID still pending | 2026-05-03 |
 
-**Gap:** DAC energy intensity <1,800 kWh/tonne (Holocene target) — no configuration file yet. Add when first Holocene performance data is disclosed (expected post-Q3 2026).
+**Gap:** DAC energy intensity <1,800 kWh/tonne (Holocene target) — no configuration file yet. Add when first Holocene performance data is disclosed (expected post-Q3 2026, pending hybrid system deployment).
+**Gap:** WTI <$50/bbl — no standalone configuration. The 45q-85 triage config covers the dual-failure scenario. If WTI alone drops below $50, the relevant response is LCV capex deferral and the Berkshire/debt capacity backstop — a financial adjustment, not a business configuration.

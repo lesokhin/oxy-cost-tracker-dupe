@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** DAC Plant 2 capex (vs. STRATOS)
 **Threshold value:** Plant 2 capex implies >30% learning rate on capex per doubling
-**Current proximity:** ⚫ No data — FID pending
+**Current proximity:** ⚫ No data — FID pending. Positive context: DOE $500M grant for South Texas Hub formally restored April 18, 2026 (~$450M undisbursed); leadership continuity confirmed (Jackson, former LCV head, becoming CEO June 1).
 
 ## The cost assumption that breaks
 At a 15% learning rate (base case), DAC plant construction costs fall slowly enough that each new plant still requires significant subsidy to justify. At a 30%+ learning rate, the cost reduction per plant is steep enough that the 5th or 6th plant is being built at a cost where private capital — not government grants — is the primary funding source. The assumption that breaks is "each DAC plant requires the same subsidy structure as the last one."

@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** Permian LOE
 **Threshold value:** Oxy LOE reaches $7.00/BOE (automation floor)
-**Current proximity:** 🟡 Approaching ($8.11/BOE today)
+**Current proximity:** 🔴 Near ($7.77/BOE Q4 2025 actual; Q1 2026 pending May 5 earnings — qualitatively described as even lower)
 
 ## The cost assumption that breaks
 Oxy's automation program (Nexus, route-less operations, autonomous artificial lift, predictive maintenance) was built as internal infrastructure to reduce its own LOE. The assumption that it is *only* valuable internally breaks when: (a) the system is mature enough that it requires minimal ongoing engineering to operate, (b) the LOE floor is reached internally (so marginal return from further internal deployment is low), and (c) the gap between Oxy's LOE and the Permian Basin average is large enough that other operators have significant willingness to pay for access to the same capability.

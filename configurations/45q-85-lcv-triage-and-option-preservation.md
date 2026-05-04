@@ -75,7 +75,7 @@ The key insight: **Oxy's structural advantage over pure-play DAC is most valuabl
 | STRATOS minimum viable operations can be sustained at 20–30% capacity factor | Mixed | Contactor and solvent system have operational minimums; below some threshold operation becomes uneconomic even for option preservation |
 | 45Q credit eventually recovers or capture cost eventually falls | Uncertain | This is the option being preserved; whether it ultimately has value is a 10–15 year political and technology bet |
 | Class VI permits maintained during minimum operations | Solid | Compliance can be maintained at low injection volumes; permits do not require full-capacity operation |
-| Holocene chemistry delivers cost breakthrough | Fragile | Acquired April 2025; no performance data; could change the economics enough to make even $85/tonne 45Q viable at lower cost |
+| Holocene chemistry delivers cost breakthrough | Fragile | Acquired April 2025; pilot at 10 t/yr as of May 2024; no public energy intensity data confirmed; Q3 2026 first hybrid Holocene/CE systems targeted — if achieved, could reduce capture cost enough to partially offset the credit reduction |
 
 ## Stress test
 The triage configuration breaks if: (a) operating STRATOS below ~20% capacity is not technically feasible (contactor minimum flow, solvent degradation at low throughput — an engineering question not yet answered publicly); (b) WTI falls below $50/bbl simultaneously with 45Q cut, eliminating the Permian subsidy; or (c) a strategic minority buyer for 1PointFive cannot be found, making the loss fully Oxy's to absorb indefinitely.

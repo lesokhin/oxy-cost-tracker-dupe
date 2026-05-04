@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** Solar LCOE (utility-scale US)
 **Threshold value:** <$30/MWh
-**Current proximity:** 🟡 Approaching ($60/MWh today; projected 2028–2030)
+**Current proximity:** 🟡 Approaching ($60/MWh today; projected 2032–2035+ — timeline extended from original 2028–2030 estimate due to 2024–2025 cost reversal: Q4 2025 installed costs +11–14% YoY driven by Section 232 metal tariffs and AD/CVD on SE Asian cells; module prices up 12% Q1 2026)
 
 ## The cost assumption that breaks
 Data center operators (Microsoft, Google, Amazon, Meta) face two simultaneous and growing constraints: they need massive quantities of low-cost, reliable power, and they need verified carbon removal to meet net-zero commitments. Currently these are purchased separately — power from utilities or PPAs, carbon credits from offset markets. The assumption that these must be separate purchases breaks when a single provider can offer both from the same physical infrastructure at a cost point that beats the sum of the two separate purchases.
@@ -96,7 +96,15 @@ DAC plant siting criteria expand beyond Permian Basin geology. The current site 
 **Critical path item:** Class VI permit secured in at least one non-Permian data center geography. Without this, Oxy cannot credibly offer the configuration to hyperscalers — they need confirmed sequestration before committing to a 15-year contract.
 
 ### The readiness gap
-Solar is projected to reach $30/MWh around 2028 — approximately 24 months from now. The minimum lead time is 24–30 months. **This threshold is approaching fast enough that the operating model transition should start now.** Specifically: Class VI permitting applications in Virginia or Arizona should be filed in 2026; hyperscaler BD conversations should begin in 2026 to map requirements before contracts are needed. If Oxy waits until solar hits $30/MWh to start building the operating model, it will be 2–3 years late to a window that may last only 2–3 years before competitors assemble comparable capabilities.
+**Timeline revised significantly.** Solar was projected to reach $30/MWh around 2028; that estimate is now likely 2032–2035+ following the reversal in the solar cost trajectory (Q4 2025 installed costs +11–14% YoY; Q1 2026 module prices at $0.28/W and rising). The 24–30 month minimum lead time means the operating model transition needs to start around **2029–2030**, not immediately.
+
+This revision reduces — but does not eliminate — the urgency of beginning now. Two items still have a long enough lead time to warrant early action:
+1. **Class VI permitting in non-Permian data center geographies** (24–36 month lead time): Virginia and Arizona permitting should begin ~2028 to be ready for a 2030–2032 project commitment.
+2. **Hyperscaler BD relationship-building**: 18-month sales cycles from first contact to signed contract mean conversations should begin ~2029. Starting now is premature given the revised timeline, but mapping the landscape (identifying which hyperscaler facilities teams to approach, what their carbon removal requirements look like) is a 2027–2028 preparation task.
+
+The original urgency framing ("start now or miss the window") was based on a 2028 threshold. That no longer applies. The revised framing: **Oxy has approximately 6 years, not 2 years.** The risk of starting too late is lower; the risk of wasting capital on premature operating model investment is now the bigger concern. Defer Class VI filings until 2028; defer hyperscaler BD until 2029. Monitor solar cost trajectory quarterly for signs of accelerated improvement.
+
+*Note: If Section 232 tariffs on polysilicon are enacted or if rate normalization resumes faster than expected, the 2032–2035+ timeline could compress. Recalibrate annually.*
 
 ---
 *Created: May 2026*
