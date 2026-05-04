@@ -32,15 +32,15 @@ Oxy Cost Factor Tracker | Confidential
 
 ---
 
-## Three decisions cannot wait; three can
+## Three of seven thresholds require decisions before Q3 2026
 
-Seven cost thresholds determine which business configurations are viable for Oxy. Three are within striking distance today.
+Three of seven Oxy cost thresholds are near their values today.
 
-Each of those three requires an operating model transition with a lead time longer than the time remaining to the threshold.
+Each requires an operating model transition that takes longer to build than the time to crossing.
 
-Deferring these decisions does not avoid them — it ensures Oxy is building the operating model after the threshold has crossed, not before.
+Two are gated by IT architectural decisions — not capital commitments.
 
-The LOE automation floor ($7.00/BOE) is now 11% away. The 45Q legislative risk is live. The carbon credit market lost its largest buyer in April 2026.
+All three need an owner and a start date assigned before Q3 2026.
 
 ---
 
@@ -49,8 +49,8 @@ The LOE automation floor ($7.00/BOE) is now 11% away. The 45Q legislative risk i
 | Engine | Cost bet | Current value | Threshold | Proximity |
 |---|---|---|---|---|
 | Permian upstream | LOE falls to automation floor | $7.77/BOE | $7.00/BOE | 🔴 Near |
-| Permian upstream | WTI stays above all-in breakeven | $71.93/bbl Q1 avg | $50.00/bbl | 🟢 Far |
-| LCV / DAC | 45Q credit survives at $180/tonne | $180/tonne | $130/tonne | 🟡 Appr. |
+| Permian upstream | WTI stays above all-in breakeven | $71.93/bbl Q1 avg | $50/bbl | 🟢 Far |
+| LCV / DAC | 45Q credit survives at sequestration value | $180/tonne | $130/tonne | 🟡 Appr. |
 | LCV / DAC | Carbon credit buyers stay above floor | ~$300/tonne | $200/tonne | 🟡 Appr. |
 | LCV / DAC | DAC cost falls via learning curve | ~$450/tonne | $200/tonne | 🟢 Far |
 | LCV / DAC | Solar removes DAC energy cost floor | $60/MWh | $30/MWh | 🟡 Appr. |
@@ -58,38 +58,38 @@ The LOE automation floor ($7.00/BOE) is now 11% away. The 45Q legislative risk i
 
 ---
 
-## Cost bets have specific thresholds; thresholds unlock specific configurations
+## Cost bets have thresholds; thresholds unlock configurations
 
 ```
 [Cost bet embedded in business model]
              ↓
-[Threshold: the specific value where economics change]
+[Threshold: specific value where economics change]
              ↓
-[New configuration: asset / labor / capital assembly that becomes viable]
+[New configuration: asset / labor / capital assembly]
              ↓
-[Operating model delta: what Oxy must build before the threshold crosses]
+[Operating model delta: what Oxy must build before crossing]
 ```
 
-`LOE → $7.00/BOE`       Nexus external licensing      18–24 months to launchable product
-`45Q → <$130/tonne`     CO2-EOR pivot                  60-day contract review (must precede cut)
-`Credits → <$200/tonne` Compliance market pivot         12–18 months to CORSIA eligibility
+`LOE $7.00/BOE`     → Nexus licensing        18–24 months to launch
+`45Q <$130/tonne`   → CO2-EOR pivot           60-day contract review
+`Credits <$200/t`   → Compliance pivot        12–18 months to CORSIA
 
 ---
 
 ## Threshold status today — three require action now
 
-| Factor | Current | Threshold | Proximity | Business consequence if crossed |
+| Factor | Current | Threshold | Proximity | Consequence if crossed |
 |---|---|---|---|---|
 | Permian LOE | $7.77/BOE | $7.00/BOE | 🔴 Near | Automation floor; Nexus licensing viable |
-| 45Q credit | $180/tonne | $130/tonne | 🟡 Appr. | VCM must carry the entire revenue gap |
+| 45Q credit | $180/tonne | $130/tonne | 🟡 Appr. | VCM must carry the full revenue gap |
 | 45Q credit | $180/tonne | $85/tonne | 🟡 Appr. | STRATOS structurally loss-making |
 | Carbon credits | ~$300/tonne | $200/tonne | 🟡 Appr. | VCM bilateral model uneconomic |
-| Solar LCOE | $60/MWh | $30/MWh | 🟡 Appr. | Energy floor lifted; datacenter bundle viable |
-| WTI price | $71.93/bbl | $50/bbl | 🟢 Far | Upstream FCF cannot fund LCV buildout |
+| Solar LCOE | $60/MWh | $30/MWh | 🟡 Appr. | Datacenter bundle viable (2032–2035+) |
+| WTI price | $71.93/bbl | $50/bbl | 🟢 Far | Upstream FCF cannot fund LCV |
 | WTI price | $71.93/bbl | $40/bbl | 🟢 Far | Permian operations stressed |
-| DAC capture cost | ~$450/tonne | $200/tonne | 🟢 Far | DAC self-sustaining without large subsidies |
-| DAC capture cost | ~$450/tonne | $150/tonne | 🟢 Far | DAC self-financing with 45Q credit alone |
-| DAC energy intensity | 2,650 kWh/t | 1,800 kWh/t | 🟢 Far | Holocene target; energy floor removed |
+| DAC cost | ~$450/tonne | $200/tonne | 🟢 Far | Industrial CO2 supply viable |
+| DAC cost | ~$450/tonne | $150/tonne | 🟢 Far | Self-financing on 45Q alone |
+| DAC energy | 2,650 kWh/t | 1,800 kWh/t | 🟢 Far | Holocene target; energy floor lifted |
 | Plant 2 capex | Pending FID | <$900M | ⚫ No data | >30% learning rate confirmed |
 
 ---
@@ -99,23 +99,27 @@ The LOE automation floor ($7.00/BOE) is now 11% away. The 45Q legislative risk i
 <div class="cols">
 <div>
 
-**LOE → $7.00/BOE floor (~Q3 2026)**
-Nexus is Oxy's operations platform — it becomes a licensable product when LOE hits the floor and the gap vs. Permian peers is large enough to monetize.
-Lead time to launchable external product: 18–24 months. Floor arrives in ~2 quarters.
+**LOE → $7.00/BOE (floor ~Q3 2026)**
+Nexus must become a multi-tenant product.
+Lead time: 18–24 months. Threshold: ~2 quarters.
+IT architecture decision is the critical path.
 
 **Carbon credits → $200/tonne**
-Microsoft paused all new carbon removal purchases in April 2026. CORSIA Phase 3 mandatory aviation compliance begins 2027 — the replacement buyer base.
-Lead time to CORSIA eligibility: 12–18 months.
+Microsoft pause is live — no resumption announced.
+CORSIA Phase 3 mandatory aviation starts 2027.
+Lead time: 12–18 months to CORSIA eligibility.
 
 </div>
 <div>
 
 **45Q credit → $130/tonne**
-Senate proposals at $36–130/tonne actively circulating. OBBBA preserved $180 in July 2025, but by a narrow Finance Committee margin.
-The EOR pivot takes 3–6 months to execute once triggered — but the contract review must happen before a cut, not after.
+Senate proposals at $36–130/tonne circulating.
+60-day contract review must precede any vote.
+Lead time: 60 days. No capital required.
 
 **Two configurations can wait:**
-Solar/datacenter colocation (threshold revised to 2032–2035+) and Plant 2 infrastructure licensing (wait for FID data).
+Solar/datacenter (threshold revised: 2032–2035+).
+Plant 2 licensor model (wait for FID data).
 
 </div>
 </div>
@@ -124,85 +128,77 @@ Solar/datacenter colocation (threshold revised to 2032–2035+) and Plant 2 infr
 
 ## ⚠ LOE floor: Nexus becomes an external licensing product
 
-At $7.00/BOE Oxy LOE vs. $10–14/BOE Permian industry average, the performance gap is $3–7/BOE — representing $110–255M/year in savings for a 100,000 BOE/day operator.
+At $7.00/BOE Oxy LOE vs. $10–14/BOE Permian average, the gap is $3–7/BOE. For a 100,000 BOE/day operator, that is $110–255M/year in potential savings.
 
-**Revenue model:** $0.20–0.50/BOE managed service fee or 20% gain-share on LOE reduction delivered. At 10 mid-sized operator clients: $70–220M/year at 60–70% margins.
+**Revenue model:** $0.20–0.50/BOE managed service fee or 20% gain-share on LOE reduction. At 10 mid-sized Permian clients: $70–220M/year at 60–70% margins.
 
-**Why this is durable:** Nexus was built for Oxy's own operations. Its predictive maintenance models are trained on actual failure data from 27,000 wells. A competitor cannot replicate this dataset without operating at scale for years — and has no reason to share it externally once they have it.
+**Why durable:** Nexus predictive models train on real failure data from 27,000 Oxy wells. Competitors cannot replicate that dataset without operating at comparable scale for years.
 
-**Why OFS incumbents cannot respond quickly:** SLB, Halliburton, and Baker Hughes have generic oilfield software — not a system trained on high-density Permian unconventional production at Oxy's scale. Building a comparable training dataset takes longer than the monetization window.
+**Why OFS incumbents cannot respond quickly:** SLB and Halliburton have generic oilfield software — not a Permian-trained system at Oxy's density. Their response takes 2–3 years to build.
 
 ---
 
-## ⚠ IT decision: Nexus is single-tenant — that must change to monetize it
+## ⚠ IT decision: Nexus must go multi-tenant to generate external revenue
 
-**The business consequence this IT decision determines:** whether Nexus generates $0 or $70–220M/year in external licensing revenue.
-
-Nexus (850 daily users, 27,000 wells) is built as internal single-tenant infrastructure. External commercialization requires one architectural decision: **single-tenant → multi-tenant**, with full data isolation between customers.
+Nexus generates $0 or $70–220M/year in external revenue based on one IT architectural decision.
 
 | Capability | Lead time | Critical path? | Status |
 |---|---|---|---|
-| Multi-tenant architecture + customer data isolation | 18–24 months | **Yes — all other work blocks on this** | Not started |
+| Multi-tenant architecture + customer data isolation | 18–24 months | Yes — all other work blocks on this | Not started |
 | External API design + documentation | 12 months | No | Not started |
 | SaaS security architecture + penetration testing | 12 months | No | Not started |
-| External customer success + support function | 12 months | No | Not started |
-| Commercial/legal licensing framework | 6 months | No | Not started |
-
-**Decision deadline:** The productization investment must be funded now. If deferred until LOE hits $7.00, Oxy will have demonstrated the capability to competitors before being able to monetize it.
+| Customer success + support function | 12 months | No | Not started |
+| Commercial licensing framework | 6 months | No | Not started |
 
 ---
 
 ## ⚠ Carbon credits: pivot from voluntary buyers to mandated buyers
 
-When VCM bilateral pricing falls below $200/tonne, Oxy pivots 1PointFive's commercial model from ESG-motivated corporate buyers to legally obligated compliance buyers — CORSIA aviation compliance and Article 6.4 sovereign purchasing programs.
+When VCM pricing falls below $200/tonne, Oxy pivots 1PointFive from ESG corporate buyers to legally obligated compliance buyers. CORSIA Phase 3 mandatory aviation compliance begins 2027 — airlines cannot opt out.
 
-CORSIA Phase 3 begins mandatory compliance in 2027 for international aviation. Airlines cannot opt out; they select suppliers before the mandate begins.
+**Why durable against pure-play DAC:** Climeworks and Heirloom have no EOR backstop — CORSIA pricing ($100–200/tonne) is existential for them. Oxy bridges the transition with Permian FCF; they cannot.
 
-**Why this configuration is durable:** Pure-play DAC operators (Climeworks, Heirloom) cannot survive the transition at CORSIA pricing ($100–200/tonne) — they have no EOR revenue backstop. Oxy can sustain operations through the VCM collapse because Permian FCF covers the gap. The competitive advantage is the ability to bridge the transition, not the compliance market access itself.
+**Leading indicator:** Microsoft — estimated 80–90% of high-durability CDR volume — paused all new carbon removal purchases in April 2026. No resumption as of May 2026.
 
-**Leading indicator now:** Microsoft — estimated 80–90% of high-durability CDR market by volume — paused all new carbon removal purchases in April 2026. No resumption announced as of May 2026.
+**Revenue floor:** CORSIA cannot replace full VCM volume in early years. It maintains operations while VCM recovers or capture costs fall toward $200/tonne.
 
 ---
 
-## ⚠ IT decision: 45Q MRV is not CORSIA-compatible — close that gap now
+## ⚠ IT decision: extending STRATOS MRV to CORSIA costs 12 months — start now
 
-**The business consequence this IT decision enables:** revenue continuity when the voluntary carbon market reprices below $200/tonne.
-
-STRATOS's existing 45Q MRV infrastructure is the foundation — but CORSIA and Article 6.4 require different documentation formats, registries, and audit chains. Extending the existing system is not a greenfield build, but it requires a decision to start.
+Extending STRATOS's 45Q MRV system for CORSIA is incremental — not a greenfield build.
 
 | Capability | Lead time | Critical path? | Status |
 |---|---|---|---|
-| CORSIA registry accreditation + ICAO eligibility review | 12–18 months | **Yes — confirms whether STRATOS credits qualify** | Not started |
+| CORSIA registry accreditation + ICAO eligibility review | 12–18 months | Yes — confirms whether STRATOS credits qualify | Not started |
 | Government procurement BD (sovereign buyer cultivation) | 12–18 months | Yes | Not started |
-| CORSIA-compatible MRV documentation (IT extension of 45Q system) | 12 months | No | Not started |
+| CORSIA-compatible MRV documentation (IT extension) | 12 months | No | Not started |
 | Article 6.4 Paris mechanism registration | 18–24 months | No | Not started |
 | Fixed-price compliance contract legal framework | 6–9 months | No | Not started |
 
-**First action:** Confirm CORSIA eligibility for STRATOS-specific credits (West Texas geography, geological storage, specific MRV protocol). This is a legal question, not a capital commitment — but it gates every subsequent step.
+---
+
+## ⚠ 45Q EOR pivot: a defensive floor, not a growth strategy
+
+If 45Q drops below $130/tonne, captured CO2 redirects from geological sequestration to EOR. Combined revenue: $85/tonne 45Q-EOR + $60–80/tonne oil uplift at $60/bbl = $145–165/tonne.
+
+This is a defensive reconfiguration — it preserves STRATOS operations through a policy shock. It does not create new competitive advantage; it prevents a policy cut from being fatal to LCV operations.
+
+**The asymmetry:** A 45Q cut to $85/tonne is existential for Climeworks and Heirloom. For Oxy, it is a revenue model adjustment. The Permian upstream is the hedge that pure-play DAC operators do not have.
+
+**Legislative status:** Proposals at $36–130/tonne circulating; OBBBA preserved $180/tonne July 2025. No Senate floor vote scheduled as of May 2026.
 
 ---
 
-## ⚠ 45Q contingency: the EOR pivot is a floor, not a strategy
+## ⚠ The 60-day contract review must precede any 45Q vote
 
-If 45Q drops below $130/tonne, captured CO2 redirects from geological sequestration to Enhanced Oil Recovery. Combined revenue: $85/tonne 45Q-EOR credit + $60–80/tonne incremental oil uplift at $60/bbl WTI = $145–165/tonne — below STRATOS's ~$450/tonne capture cost, but survivable with Permian FCF covering the operating loss.
+The EOR pivot takes 3–6 months to execute once triggered. The physical infrastructure is ready — 1,600 miles of CO2 pipeline connects STRATOS to EOR fields today.
 
-This is a defensive reconfiguration. It preserves Oxy's ability to keep STRATOS operating through a policy shock that would force pure-play DAC operators to shut down. It does not create new competitive advantage.
+Six offtake contracts — Microsoft, Amazon, Airbus, AT&T, JPMorgan, Bain — contain modification rights and penalty structures governing CO2 redirection. A full review takes ~60 days.
 
-**The asymmetry that matters:** A 45Q cut to $85/tonne is existential for Climeworks and Heirloom — they have no EOR backstop. For Oxy, it is a revenue model adjustment. The dual-engine model exists precisely to create this asymmetry.
+This review must exist before a 45Q vote — not after. Once a cut is enacted, every counterparty's legal team activates simultaneously.
 
-**Legislative status:** Proposals at $36–130/tonne circulating; no Senate floor vote scheduled; OBBBA preserved $180/tonne in July 2025.
-
----
-
-## ⚠ The 60-day legal review that must precede any 45Q vote
-
-The EOR pivot takes 3–6 months to execute once triggered. The physical infrastructure is ready — the 1,600-mile CO2 pipeline connects STRATOS to EOR fields today.
-
-The blocking item is contract renegotiation. Offtake agreements with Microsoft, Amazon, Airbus, AT&T, JPMorgan, and Bain & Company each contain modification rights, termination clauses, and penalty structures governing whether CO2 volumes can be redirected. A full legal review of all 1PointFive contracts takes ~60 days.
-
-This review must exist before a 45Q vote — not after. Once a cut is enacted, every counterparty's legal team activates simultaneously. Oxy's negotiating position is strongest before the cut.
-
-**Current status:** Physical infrastructure in place. Offtake contract review: not yet initiated.
+Oxy's position is strongest before the cut — counterparties cannot predict whether it will occur. **Current status:** Physical infrastructure ready. Contract review: not yet initiated.
 
 ---
 
@@ -211,98 +207,99 @@ This review must exist before a 45Q vote — not after. Once a cut is enacted, e
 <div class="cols">
 <div>
 
-**Plant 2 capex → >30% learning rate**
-Threshold: <$900M vs. STRATOS $1.3B | Proximity: ⚫ No data
-DOE $500M grant restored April 18; Jackson (LCV head) becomes CEO June 1
+**Plant 2 → >30% learning rate**
+Threshold: <$900M capex vs. STRATOS $1.3B
+Proximity: ⚫ No data — FID pending
+DOE $500M grant restored April 18.
+Jackson (LCV head) becomes CEO June 1.
 
-If LR exceeds 30%, Oxy restructures 1PointFive as a technology licensor + EPC contractor. Revenue: $50–100M license fee + 10–15% EPC margin + $20–30M/year O&M.
-
-**Wait for FID.** Start OM transition immediately after if LR ≥30% confirmed. Lead time: 12–18 months post-FID.
+If LR >30%: Oxy licenses tech + runs EPC.
+Revenue: $50–100M license fee per plant.
+**Wait for FID. Start OM 1–2 months after.**
 
 </div>
 <div>
 
 **DAC cost → <$200/tonne**
-Threshold: ~$450/tonne today | Proximity: 🟢 Far (~2032–2037)
+Threshold: ~$450/tonne today → $200/tonne
+Proximity: 🟢 Far (~2032–2037)
 
-At $200/tonne, the 1,600-mile Permian CO2 pipeline becomes a merchant distribution asset. Oxy sells DAC CO2 to industrial buyers at $150–250/tonne — no voluntary carbon market required.
+At $200/tonne, the CO2 pipeline becomes a merchant distribution asset. Oxy sells industrial CO2 at $150–250/tonne — no VCM required.
 
-**Do not start the OM transition yet.** Begin industrial CO2 buyer relationships in ~2029. The pipeline is the moat — no competitor can replicate it, so first-mover urgency is lower.
+**Begin industrial CO2 buyer relationships ~2029.** Pipeline moat: no competitor can replicate.
 
 </div>
 </div>
 
 ---
 
-## Solar + datacenter colocation: urgency revised from 2026 to 2029
+## Solar + datacenter colocation: urgency revised to 2029–2030
 
-**Configuration:** Oxy co-locates DAC plants with hyperscaler data centers — selling bundled power + carbon removal as a single infrastructure services contract. At $30/MWh solar, energy cost falls to ~$80/tonne, making the bundle competitive against separate power and carbon purchases.
+**Configuration:** Oxy bundles DAC + solar for hyperscalers as a single infrastructure services contract. At $30/MWh solar, DAC energy cost drops to ~$80/tonne, making the bundle competitive.
 
-**Timeline revised.** Solar was projected to reach $30/MWh in 2028. The revised projection is 2032–2035+ following the 2024–2025 cost reversal: Q4 2025 US utility-scale installed costs rose 11–14% YoY (Section 232 metal tariffs; AD/CVD on SE Asian cells at 375–652%; Q1 2026 module prices up 12%).
+**Timeline revised.** Projected $30/MWh by 2028; revised to 2032–2035+ after Q4 2025 cost reversal. Installed costs rose +11–14% YoY: Section 232 tariffs, AD/CVD at 375–652% on SE Asian cells.
 
-With a 2032 threshold and a 24–30 month lead time, operating model transition should start in **2029–2030**, not 2026. The original "start now" urgency no longer applies.
+With a 2032 threshold and 24–30 month lead time, OM transition starts 2029–2030. The original "start now" urgency no longer applies.
 
-**Watch list:** Class VI permitting in Virginia/Arizona (36-month lead time) — file in 2028. Hyperscaler BD — begin in 2029. Monitor solar tariff trajectory quarterly for signs of resumption.
+**Watch:** Class VI permitting in Virginia/Arizona — file in 2028. Hyperscaler BD — begin 2029. Monitor solar tariff quarterly for signs of reversal.
 
 ---
 
-## For Oxy, IT and business model are not separate concerns
+## For Oxy, the IT operating model is the business model
 
-Oxy's competitive advantages are encoded in software and operational data. Two of the three urgent configurations require IT architectural decisions — not capital commitments — that determine whether the advantage is monetizable.
+Oxy's competitive advantages are encoded in operational data and software. Two of the three urgent configurations are gated by IT architectural decisions, not capital commitments.
 
-**Nexus:** The IT decision (single-tenant → multi-tenant architecture) is the gate between "internal cost reduction tool" and "$70–220M/year external revenue stream." This is not an operations decision or a finance decision — it is an IT architectural commitment with a quantified business consequence.
+**Nexus:** The single-tenant → multi-tenant decision is the gate between $0 and $70–220M/year in external revenue. The LOE performance gap has no commercial expression without the IT architecture change.
 
-**Compliance pivot:** The existing 45Q MRV infrastructure is the foundation for CORSIA eligibility. Extending it to CORSIA-compatible documentation is an IT extension, not a greenfield build. But it requires a decision to start — one that is not currently underway.
+**Compliance pivot:** The 45Q MRV system built for STRATOS is the foundation for CORSIA eligibility — extending it is an IT project. Not starting means no qualified buyer base when VCM reprices.
 
-For both configurations, the IT decision is the critical path item. The cost of the decision is known. The cost of not making it is the full value of the configuration.
+For both: the IT decision is the critical path item. The cost of making it is known. The cost of not making it is the full value of the configuration.
 
 ---
 
 ## Three decisions — nothing else is on this slide
 
+None require capital — each requires an owner and a start date.
+
 | Decision | Deadline | Consequence of deferral |
 |---|---|---|
-| Fund Nexus productization (multi-tenant architecture decision) | Now — LOE floor arrives ~Q3 2026 | 18–24 months late to market; Oxy demonstrates the capability to competitors before being able to monetize it |
-| Begin CORSIA eligibility review and government BD | Now — Microsoft pause is live | Oxy reaches the $200/tonne credit threshold without a qualified alternative buyer base; VCM becomes the only channel at the moment it has failed |
-| Complete offtake contract legal review (60 days) | Before any 45Q Senate vote | 45Q cut enacted; EOR pivot blocked by unknown contract terms; Oxy negotiates from a weakened position under time pressure |
-
-None of these decisions require capital. Each requires an owner and a start date.
+| Fund Nexus multi-tenant architecture | Now — LOE floor ~Q3 2026 | 18–24 months late; competitors see the gap before Oxy monetizes it |
+| Begin CORSIA eligibility review + gov't BD | Now — Microsoft pause live | No qualified buyer base when VCM falls below $200/tonne |
+| Complete 1PointFive offtake contract review | Before any 45Q Senate vote | EOR pivot delayed; Oxy negotiates from weakest position post-cut |
 
 ---
 
 ## What deferral costs, in specific terms
 
-**Nexus productization:** The data moat (27,000 wells of failure data) is most valuable when Oxy's LOE gap vs. peers is largest. That gap is $3–7/BOE today. It closes as competitors also improve. Starting productization after the floor is reached means entering the market 18–24 months late into a window that closes as the gap closes. The revenue lost is $70–220M/year for each year of delay.
+**Nexus:** The $3–7/BOE LOE gap closes as competitors improve. Entering market 18–24 months late means $70–220M/year of foregone revenue for each year of delay.
 
-**Compliance pivot:** CORSIA airlines select suppliers before 2027. The CORSIA eligibility review takes 12–18 months. Starting mid-2026 gives a narrow window to be ready. Starting in 2027 means Oxy is not a qualified supplier at the moment aviation compliance demand becomes legally mandated — the exact moment demand is most certain.
+**CORSIA:** Airlines select suppliers before 2027 mandatory compliance begins. Starting eligibility mid-2026 qualifies Oxy; starting 2027 means missing the window when aviation demand is most legally certain.
 
-**Contract review:** After a 45Q vote, every counterparty's legal team activates simultaneously. Oxy's negotiating position is stronger before a cut — post-cut, counterparties know Oxy's economics are stressed and will extract concessions on modification terms and penalties. The 60-day review costs nothing to initiate and removes this exposure.
+**Contract review:** Six counterparties activate simultaneously post-cut; Oxy negotiates from a weakened position. The review is 60 days, costs nothing, and Oxy's leverage is highest pre-cut.
 
 ---
 
-## How this project tracks these bets going forward
+## This system surfaces decisions before thresholds cross — not after
 
-**Eight cost factors are monitored continuously.** Each has a data log, a threshold registry, and a proximity assessment updated from primary sources (Oxy earnings, EIA, Lazard, legislative filings). When proximity changes, the relevant configuration file is reviewed and the operating model readiness table in `thresholds.md` is updated.
+**Eight cost factors are monitored continuously** from primary sources: Oxy earnings, EIA, Lazard, legislative filings. When proximity changes, the relevant configuration and OM readiness table in `thresholds.md` are updated.
 
-**The decision handoff works like this:** The tracking system detects when lead time has been exceeded by time remaining to threshold. It surfaces the specific decision required — owner, deadline, consequence of deferral — before the threshold crosses, not after. The three decisions on the prior slide were surfaced by this system. The next earnings cycle (Oxy Q1 2026, May 5–6) will update the LOE and Plant 2 FID data.
+**Decision handoff:** When lead time exceeds time to threshold, the system surfaces the required decision — owner, deadline, consequence of deferral — before the crossing, not after. Next update: Oxy Q1 2026 earnings (May 5–6) for LOE actual and Plant 2 FID guidance.
 
 ---
 <!-- _class: invert -->
 
-## Appendix: Full threshold registry — May 2026
+## Appendix: Full threshold registry — none crossed as of May 2026
 
 | Factor | Current value | Threshold | Proximity | Notes |
 |---|---|---|---|---|
-| DAC capture cost | ~$450/tonne | $200/tonne | 🟢 Far | 4–6 doublings at 15% LR; ~2032–2037 |
+| DAC capture cost | ~$450/tonne | $200/tonne | 🟢 Far | ~4–6 doublings at 15% LR; ~2032–2037 |
 | DAC capture cost | ~$450/tonne | $150/tonne | 🟢 Far | Removes VCM dependency; ~2035–2040 |
 | 45Q credit | $180/tonne | $130/tonne | 🟡 Appr. | Proposals at $36–130/tonne circulating |
 | 45Q credit | $180/tonne | $85/tonne | 🟡 Appr. | Structural loss-making at STRATOS cost |
 | Permian LOE | $7.77/BOE | $7.00/BOE | 🔴 Near | Q4 2025 actual; Q1 2026 pending May 5 |
-| WTI crude price | $71.93/bbl Q1 avg | $50/bbl | 🟢 Far | Hormuz supply shock at ~$100 spot |
-| WTI crude price | $71.93/bbl Q1 avg | $40/bbl | 🟢 Far | Permian operating breakeven |
-| Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | 2032–2035+ revised; cost reversal in 2024–25 |
+| WTI crude | $71.93/bbl Q1 avg | $50/bbl | 🟢 Far | Hormuz supply shock; ~$100 spot |
+| WTI crude | $71.93/bbl Q1 avg | $40/bbl | 🟢 Far | Permian operating breakeven |
+| Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | Revised to 2032–2035+ from 2028–2030 |
 | Plant 2 capex | Pending FID | <$900M | ⚫ No data | DOE grant restored Apr 18; FID unannounced |
 | Carbon credits | ~$300/tonne | $200/tonne | 🟡 Appr. | Microsoft pause Apr 2026; no resumption |
-| DAC energy intensity | 2,650 kWh/t | 1,800 kWh/t | 🟢 Far | Holocene pilot 10 t/yr; no public data |
-
-*Crossed thresholds: None as of May 2026*
+| DAC energy intensity | 2,650 kWh/t | 1,800 kWh/t | 🟢 Far | Holocene pilot; no public data confirmed |
