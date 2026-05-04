@@ -1,9 +1,60 @@
+---
+id: plant2-30lr-gigascale-buildout
+trigger:
+  factor: plant-2-capex
+  threshold: 900
+  unit: $M (implies >30% learning rate)
+  proximity: no-data
+
+requires_capabilities:
+  - id: dac-technology-licensing
+    status: not-started
+    lead_time_months: "12-18"
+    critical_path: true
+    build_or_acquire: build
+  - id: epc-contractor-management
+    status: not-started
+    lead_time_months: "12-18"
+    critical_path: false
+    build_or_acquire: build
+
+it_requires:
+  - id: ip-licensing-platform
+    name: Technology licensing management and royalty tracking system
+    current_state: none
+    required_state: licensing-management-system
+    critical_path: false
+    lead_time_months: "6-9"
+    changes:
+      - License agreement tracking and royalty calculation
+      - Third-party operator performance monitoring (SLA against license terms)
+      - IP access controls and audit logging
+  - id: multi-tenant-o-and-m-platform
+    name: O&M operations platform for third-party licensed plants
+    current_state: oxy-internal-only
+    required_state: multi-operator-saas
+    critical_path: false
+    lead_time_months: "12"
+    changes:
+      - Separate operational dashboards per licensed plant
+      - Performance benchmarking against Oxy reference plants
+      - Remote monitoring access for licensed operators
+
+om_readiness: not-started
+decision_gate: strategic
+start_transition_by: "post-plant2-FID"
+notes: >
+  Correct posture is to wait for Plant 2 FID data before starting this
+  transition. If Plant 2 capex confirms >30% learning rate, start immediately.
+  Start_transition_by will be updated when FID is announced.
+---
+
 # Accelerated DAC plant rollout as infrastructure business
 
 ## Trigger threshold
 **Factor:** DAC Plant 2 capex (vs. STRATOS)
 **Threshold value:** Plant 2 capex implies >30% learning rate on capex per doubling
-**Current proximity:** ⚫ No data — FID pending. Positive context: DOE $500M grant for South Texas Hub formally restored April 18, 2026 (~$450M undisbursed); leadership continuity confirmed (Jackson, former LCV head, becoming CEO June 1).
+**Current proximity:** ⚫ No data — FID pending
 
 ## The cost assumption that breaks
 At a 15% learning rate (base case), DAC plant construction costs fall slowly enough that each new plant still requires significant subsidy to justify. At a 30%+ learning rate, the cost reduction per plant is steep enough that the 5th or 6th plant is being built at a cost where private capital — not government grants — is the primary funding source. The assumption that breaks is "each DAC plant requires the same subsidy structure as the last one."

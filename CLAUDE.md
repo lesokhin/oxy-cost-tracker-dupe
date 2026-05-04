@@ -7,10 +7,13 @@ The analytical method is in @framework/analytical-framework.md. Read it before m
 
 ## File map
 ```
-PROJECT.md          Human reference only; do no load into session context
 framework/          Analytical method, Oxy business model, threshold registry
 factors/            One file per tracked cost factor, updated with new data
 configurations/     Candidate new business configurations, one per threshold trigger
+operating-model/    Operating Model as Code — current state declarations and transition plans
+  current/          Business capabilities, assets, IT capabilities, services, infrastructure
+  schema/           YAML schema reference
+  plans/            Generated transition plans (written by /plan-transition)
 research/           Source list and standard search queries
 updates/            Dated update logs written after each research session
 .claude/commands/   Slash commands for recurring workflows
@@ -30,6 +33,7 @@ updates/            Dated update logs written after each research session
 4. If yes: dated entry written in `updates/` describing which threshold and what it means for Oxy's model
 5. `framework/thresholds.md` status column updated
 6. If a threshold has been crossed or proximity has changed: run `/explore-configurations [threshold]` to check whether existing configurations need updating or new ones should be created
+7. If a configuration's `om_readiness` status should change given updated threshold proximity: run `/plan-transition [config]` to generate or refresh the transition plan
 
 ## What to avoid
 - Do not summarize source articles; extract specific numbers, dates, and units only

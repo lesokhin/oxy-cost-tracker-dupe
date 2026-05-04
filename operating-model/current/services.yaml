@@ -1,0 +1,179 @@
+# operating-model/current/services.yaml
+# Core IT services: the building blocks that IT capabilities depend on.
+# Maps to actual systems; references IaC repos where they exist.
+# Last reviewed: May 2026
+
+services:
+
+  # ── Core digital operations platform ─────────────────────────────────────
+
+  - id: nexus-core-platform
+    name: Nexus well management platform
+    type: internal-saas
+    owner: digital-operations-team
+    tech_stack: [python, react, postgresql, azure]
+    tenancy: single               # ⚠ KEY CONSTRAINT — blocks loe-7 configuration
+    external_api: false           # ⚠ KEY CONSTRAINT — blocks loe-7 configuration
+    api_contract: internal-only
+    iac_repo: null                # Not yet infrastructure-as-code
+    slo:
+      availability_pct: 99.5
+      response_time_p95_ms: 500
+    data_classification: confidential-operational
+    notes: >
+      CRITICAL CONSTRAINT NOTE: These two fields block the loe-7-autonomous-
+      operator configuration:
+        tenancy: single      → must become multi-tenant-saas
+        external_api: false  → must become versioned-documented-stable-api
+      When either field changes, update this file and re-run
+      /plan-transition loe-7 to regenerate the transition plan.
+
+  - id: ml-inference-engine
+    name: ML model serving platform
+    type: internal-platform
+    owner: ai-center-of-excellence
+    tech_stack: [python, azure-ml, kubernetes]
+    models_in_production:
+      - id: autonomous-lift-esp
+        version: "3.2"
+        accuracy: ">95% vs manual"
+      - id: autonomous-lift-gas
+        version: "2.8"
+        wells_managed: 1300
+      - id: predictive-maintenance-surface
+        version: "2.1"
+      - id: liquid-loading-detection
+        version: "4.0"
+        response_improvement: "15d → 2-3d"
+      - id: anomaly-detection-wells
+        version: "1.9"
+    iac_repo: internal/mlops-platform
+    slo:
+      inference_latency_p99_ms: 200
+      model_refresh_frequency: weekly
+    training_data_source: pi-historian-data   # The competitive moat asset
+    notes: >
+      The training data (pi-historian-data asset) is what makes these models
+      competitive. The inference infrastructure is replicable; the training
+      dataset is not. Data governance controls should be applied before any
+      external exposure of model outputs that could reveal training distributions.
+
+  - id: scada-integration-layer
+    name: SCADA data ingestion and normalization
+    type: integration-service
+    owner: operations-technology-team
+    protocols: [OPC-UA, Modbus, PI-AF]
+    sites_connected: ~400         # Field sites with real-time telemetry
+    data_volume_per_day_tb: ~2
+    deployment: hybrid-edge-central
+    edge_compute: ruggedized-industrial-pcs
+    connectivity: cellular-4g-with-satellite-backup
+    constraint: intermittent-connectivity
+    notes: >
+      Intermittent connectivity constraint shapes the autonomous lift
+      architecture — models must run locally at edge when connection drops.
+      Cached models at edge sites prevent production impact during outages.
+
+  - id: historian-api
+    name: Production data historian API
+    type: data-service
+    owner: digital-operations-team
+    underlying_system: OSIsoft-PI
+    records: 50B+
+    time_series_tags: ~2M         # Individual sensor/measurement points
+    data_retention: 10+ years
+    access: internal-only
+    notes: >
+      This is the PI historian dataset declared as an asset in assets.yaml.
+      Exposing this API externally (required for Nexus external product) creates
+      risk of revealing training data distributions. Federated learning or
+      on-premise inference architecture mitigates this — customers run models
+      locally, only gradients return to Oxy.
+
+  # ── Low Carbon Ventures services ─────────────────────────────────────────
+
+  - id: dcs-distributed-control-system
+    name: STRATOS distributed control system
+    type: operational-technology
+    owner: lcv-operations
+    vendor: [Honeywell, Emerson]
+    deployment: on-premise-stratos
+    connectivity: air-gapped-except-monitoring-feeds
+    notes: >
+      Air-gapped for safety and security. Monitoring data extracted via
+      one-way data diode to corporate network. Control inputs remain
+      isolated from internet-facing systems.
+
+  - id: mrv-reporting-pipeline
+    name: MRV data pipeline for carbon credit verification
+    type: compliance-pipeline
+    owner: lcv-compliance-team
+    outputs:
+      - id: epa-subpart-rr
+        status: operational
+        risk: >
+          EPA proposed rollback of subpart RR framework (2025-2026).
+          Treasury Notice 2026-1 provides safe harbor for 2025.
+          Long-term MRV framework uncertain — monitor closely.
+      - id: registry-submissions
+        registries: [Gold Standard, Verra (VCS), Puro.earth]
+    data_sources:
+      - dac-plant-control
+      - co2-pipeline-scada
+    status: operational
+    notes: >
+      Mission-critical for credit revenue. Any gap in verified capture data
+      voids 45Q credit eligibility for that period. Compliance risk from
+      EPA subpart RR uncertainty should be tracked in 45q-policy.md.
+
+  - id: pipeline-scada-system
+    name: CO2 pipeline SCADA
+    type: operational-technology
+    owner: pipeline-operations
+    deployment: hybrid-field-central
+    coverage: full-1600-mile-network
+
+  - id: energy-management-system
+    name: STRATOS energy management (solar + grid)
+    type: operational-technology
+    owner: lcv-operations
+    deployment: on-premise-stratos
+    notes: >
+      Manages dispatch between 145MW dedicated solar and grid backup.
+      Energy cost optimization is continuous — solar output variability
+      affects DAC process rates and capture economics in real time.
+
+  - id: asset-registry
+    name: Equipment and asset registry
+    type: internal-system
+    owner: operations-technology-team
+    notes: >
+      Master record for all field equipment. Predictive maintenance models
+      join sensor data to asset registry to retrieve equipment history,
+      age, and maintenance records.
+
+  # ── Services not yet built (referenced by IT capabilities) ────────────────
+
+  - id: nexus-external-api
+    name: Versioned external API for Nexus (not yet built)
+    status: not-started
+    required_by_configuration: loe-7-autonomous-operator
+    lead_time_months: 9
+    requirements:
+      - REST API with OAuth2 authentication
+      - Rate limiting and quotas per tenant
+      - API versioning policy (semver)
+      - Developer documentation and sandbox environment
+      - SLA commitments for external customers
+
+  - id: federated-learning-pipeline
+    name: Federated learning / on-premise inference for external customers
+    status: not-started
+    required_by_configuration: loe-7-autonomous-operator
+    lead_time_months: 12-15
+    notes: >
+      Architectural option to avoid exposing PI historian training data
+      to external operator customers. Models run at customer site; only
+      gradient updates return to Oxy for model improvement. Decision
+      whether to build this vs. simpler data isolation must be made in
+      the first 60 days of the Nexus productization project.

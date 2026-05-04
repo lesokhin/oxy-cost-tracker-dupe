@@ -1,0 +1,162 @@
+# operating-model/schema/it-capability.schema.yaml
+# Schema reference for all operating-model YAML files.
+# Not a formal JSON Schema — a human-readable contract for the fields
+# Claude Code uses when reading and writing operating model declarations.
+
+schemas:
+
+  # ── capabilities.yaml ─────────────────────────────────────────────────────
+  capability:
+    required:
+      - id               # string: kebab-case unique identifier
+      - name             # string: human-readable name
+      - status           # enum: operational | partial | not-started | deprecated
+    optional:
+      - coverage_pct     # number: percentage of relevant scope covered
+      - supports_it_capability  # string: id of linked IT capability
+      - dependencies     # list of string ids (capabilities or services)
+      - blocks_configuration    # string: configuration id this prevents
+      - estimated_lead_time_months  # string: "12" or "12-18"
+      - decision_gate    # enum: strategic | operational | none
+      - notes            # string: free-form context
+    status_definitions:
+      operational: Fully deployed, meeting SLO, in production use
+      partial: Deployed but not at full coverage or capability
+      not-started: Identified as needed but no work begun
+      deprecated: Being phased out; do not build dependencies on it
+
+  # ── assets.yaml ───────────────────────────────────────────────────────────
+  asset:
+    required:
+      - id
+      - name
+      - type             # enum: subsurface-mineral-rights | pipeline | plant |
+                         #       ip | data | financial | relationship
+      - replaceability   # string: how hard/expensive to replicate
+    optional:
+      - status
+      - primary_use
+      - secondary_use
+      - configurations_dependent  # list: which configurations rely on this asset
+      - competitive_moat          # boolean
+      - notes
+
+  # ── it-capabilities.yaml ──────────────────────────────────────────────────
+  it_capability:
+    required:
+      - id
+      - name
+      - status
+      - supports_business_capability  # string: id from capabilities.yaml
+      - depends_on_services           # list: ids from services.yaml
+      - deployment                    # string: where this runs
+    optional:
+      - slo              # object: measurable service level objectives
+      - data_inputs      # list of {id, frequency, protocol}
+      - data_outputs     # list of {id, consumers, channel}
+      - external_api     # boolean: whether this is exposed externally
+      - blocks_configuration
+      - lead_time_months
+      - critical_path    # boolean
+      - changes_required # list: what must change for this to be built
+      - notes
+
+  # ── services.yaml ─────────────────────────────────────────────────────────
+  service:
+    required:
+      - id
+      - name
+      - type             # enum: internal-saas | internal-platform | integration-service |
+                         #       operational-technology | compliance-pipeline |
+                         #       data-service
+      - owner            # string: team name
+    optional:
+      - tech_stack       # list
+      - tenancy          # enum: single | multi  ← KEY FIELD for loe-7 config
+      - external_api     # boolean               ← KEY FIELD for loe-7 config
+      - iac_repo         # string: path to IaC repo, or null
+      - slo              # object
+      - data_classification
+      - status           # enum: operational | partial | not-started
+      - required_by_configuration
+      - notes
+
+  # ── infrastructure.yaml ───────────────────────────────────────────────────
+  infrastructure_node:
+    required:
+      - id
+      - type             # enum: cloud | edge | on-premise | planned
+    optional:
+      - provider
+      - primary_region
+      - iac_repo
+      - workloads        # list of service ids
+      - connectivity
+      - constraint       # string: architectural constraint that shapes design
+      - status
+      - notes
+
+  # ── Configuration frontmatter (configurations/*.md) ──────────────────────
+  configuration_frontmatter:
+    required:
+      - id               # string: matches filename without .md
+      - trigger          # object: {factor, threshold, unit, proximity}
+    optional:
+      - requires_capabilities   # list of capability change objects
+      - it_requires             # list of IT change objects
+      - om_readiness   # enum: not-started | early-stage | in-progress | ready
+      - decision_gate  # enum: strategic | operational | none
+      - start_transition_by  # string: e.g. "2026-Q2"
+
+  capability_change_object:
+    required:
+      - id
+      - status           # enum: not-started | in-progress | ready
+      - lead_time_months # string: "12" or "12-18"
+      - build_or_acquire # enum: build | acquire | partner
+    optional:
+      - critical_path    # boolean
+
+  it_change_object:
+    required:
+      - id
+      - name
+      - current_state    # string: description of current state
+      - required_state   # string: description of required state
+      - lead_time_months # string
+    optional:
+      - blocks           # string: capability id this change enables
+      - critical_path    # boolean
+      - changes          # list of strings: specific technical changes
+      - notes
+
+# ── Field values that trigger automated actions in /plan-transition ──────────
+# When Claude Code reads operating model files and generates plans,
+# these field values carry specific meaning:
+
+trigger_fields:
+  - field: tenancy
+    value: single
+    implication: >
+      Service cannot be used by external customers. Any configuration
+      requiring external access depends on this changing to multi-tenant.
+
+  - field: external_api
+    value: false
+    implication: >
+      No external programmatic access to this service. Blocks any
+      configuration that requires third-party integration or customer access.
+
+  - field: decision_gate
+    value: strategic
+    implication: >
+      Leadership authorization required before transition can begin.
+      Plan generator must flag this as a prerequisite decision, not
+      just an execution step.
+
+  - field: critical_path
+    value: true
+    implication: >
+      This change determines the overall transition timeline. Its lead time
+      sets the minimum time before the configuration can be executed.
+      If lead_time >= time_to_threshold, flag URGENT in the plan.

@@ -1,9 +1,81 @@
+---
+id: loe-7-autonomous-operator
+trigger:
+  factor: permian-loe
+  threshold: 7.00
+  unit: $/BOE
+  proximity: approaching
+
+requires_capabilities:
+  - id: nexus-external-product
+    status: not-started
+    lead_time_months: "18-24"
+    critical_path: true
+    build_or_acquire: build
+  - id: external-customer-success
+    status: not-started
+    lead_time_months: "12"
+    critical_path: false
+    build_or_acquire: build
+  - id: saas-commercial-framework
+    status: not-started
+    lead_time_months: "6"
+    critical_path: false
+    build_or_acquire: build
+
+it_requires:
+  - id: nexus-multi-tenant-architecture
+    name: Nexus refactored for multi-tenancy
+    current_state: single-tenant-internal
+    required_state: multi-tenant-saas
+    blocks: nexus-external-product
+    critical_path: true
+    lead_time_months: "18"
+    changes:
+      - data-isolation-per-tenant (row-level or schema)
+      - external-REST-API with auth and rate limiting
+      - tenant-specific model training pipelines
+      - usage-metering-for-billing
+  - id: security-architecture-external
+    name: SOC 2 Type II security posture
+    current_state: internal-confidential
+    required_state: soc2-compliant-saas
+    critical_path: false
+    lead_time_months: "12"
+    changes:
+      - soc2-type2-certification
+      - pen-testing-program
+      - customer-data-isolation-audit
+  - id: historian-data-portability
+    name: Customer data onboarding toolkit
+    current_state: oxy-internal-pi-only
+    required_state: multi-source-ingestion
+    critical_path: false
+    lead_time_months: "9"
+    changes:
+      - OPC-UA-onboarding-toolkit
+      - PI-connector-for-external-systems
+  - id: federated-learning-pipeline
+    name: Federated learning to protect PI historian training data
+    current_state: none
+    required_state: on-premise-inference-option
+    critical_path: false
+    lead_time_months: "12-15"
+    notes: >
+      Architectural decision (federated vs isolated vs separate instances)
+      must be made in month 0-2 before refactor is committed to.
+
+om_readiness: not-started
+decision_gate: strategic
+start_transition_by: "2026-Q2"
+---
+
 # License "ruthless operations" stack to other Permian operators
 
 ## Trigger threshold
 **Factor:** Permian LOE
 **Threshold value:** Oxy LOE reaches $7.00/BOE (automation floor)
-**Current proximity:** 🔴 Near ($7.77/BOE Q4 2025 actual; Q1 2026 pending May 5 earnings — qualitatively described as even lower)
+**Current proximity:** 🟡 Approaching ($8.11/BOE today)
 
 ## The cost assumption that breaks
 Oxy's automation program (Nexus, route-less operations, autonomous artificial lift, predictive maintenance) was built as internal infrastructure to reduce its own LOE. The assumption that it is *only* valuable internally breaks when: (a) the system is mature enough that it requires minimal ongoing engineering to operate, (b) the LOE floor is reached internally (so marginal return from further internal deployment is low), and (c) the gap between Oxy's LOE and the Permian Basin average is large enough that other operators have significant willingness to pay for access to the same capability.

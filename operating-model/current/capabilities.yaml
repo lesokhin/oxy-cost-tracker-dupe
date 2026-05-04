@@ -1,0 +1,178 @@
+# operating-model/current/capabilities.yaml
+# Business capabilities: what Oxy can currently do, with measurable attributes.
+# Each capability links downward to IT capabilities via the id field.
+# Status: operational | partial | not-started | deprecated
+# Last reviewed: May 2026
+
+capabilities:
+
+  # ── Upstream / Permian operations ─────────────────────────────────────────
+
+  - id: exception-based-surveillance
+    name: Exception-based well surveillance (Nexus)
+    status: operational
+    coverage_pct: 40              # of onshore production; target 80%+ by end 2026
+    technology: Nexus
+    loe_impact_per_boe: -0.45     # $/BOE reduction vs. conventional field routes
+    wells_managed: 27000
+    daily_users: 850
+    supports_it_capability: nexus-well-surveillance
+    dependencies:
+      - scada-sensor-network
+      - nexus-core-platform
+    notes: >
+      Rolling out to CrownRock acreage. 40% coverage as of Q2 2025.
+      Each doubling of coverage adds approximately $0.40-0.50/BOE LOE reduction.
+
+  - id: autonomous-artificial-lift
+    name: Autonomous artificial lift setpoint control
+    status: operational
+    coverage: partial             # ESP + gas lift operational; beam pump partial
+    wells_autonomous: 1300        # gas lift wells under autonomous control
+    production_uplift_pct: 2-4    # per well vs. manual management
+    run_life_improvement: true    # fewer workovers from ESP failure
+    supports_it_capability: autonomous-lift-optimization
+    dependencies:
+      - nexus-core-platform
+      - downhole-sensors
+      - ml-inference-engine
+    notes: >
+      Neural-net models write optimal pump setpoints directly to field control
+      systems. Beam pump ML classification deployed for failure detection;
+      autonomous setpoint control for beam pumps still partial.
+
+  - id: predictive-maintenance
+    name: Predictive maintenance (surface equipment)
+    status: operational
+    coverage: partial
+    downtime_reduction: "15 days → 2-3 days per liquid loading event"
+    equipment_covered:
+      - compressors
+      - separators
+      - electric-submersible-pumps
+      - surface-motors
+    supports_it_capability: predictive-maintenance-engine
+    dependencies:
+      - scada-sensor-network
+      - ml-inference-engine
+      - asset-registry
+    notes: >
+      AI-driven liquid loading detection is the highest-impact application.
+      Drone-based corrosion detection (AI camera) also operational.
+
+  - id: automated-drilling
+    name: Automated well planning and drilling optimization
+    status: operational
+    d_and_c_reduction_yoy_pct: 13   # 2024 vs 2025
+    cycle_time_days: 63              # rig to production; down from ~95 in 2019
+    delaware_drilling_time_improvement_pct: 20   # Q2 2025 vs prior year
+    pad_size_current: "2-3 wells"
+    pad_size_target: "4-6 wells"
+    dependencies:
+      - automated-rig-controls
+      - well-planning-software
+    notes: >
+      Automated rigs with plug-and-play automation and enhanced downhole sensors.
+      Pad consolidation (2-3 → 4-6 wells) reduces fixed infrastructure cost
+      per wellbore, improving LOE directly.
+
+  # ── Low Carbon Ventures ───────────────────────────────────────────────────
+
+  - id: dac-plant-operations
+    name: DAC plant construction and operations
+    status: partial               # STRATOS commissioning Q2 2026; not yet full scale
+    reference_plants: 1           # STRATOS only
+    capacity_tonne_yr_phase1: 250000    # Phase 1
+    capacity_tonne_yr_nameplate: 500000 # Full ramp target
+    technology: liquid-solvent-agw      # Carbon Engineering process
+    cost_per_tonne_estimated: 400-500
+    supports_it_capability: dac-plant-control
+    dependencies:
+      - carbon-engineering-ip
+      - class-vi-permits-permian
+      - solar-generation-stratos
+    notes: >
+      Holocene IP acquired April 2025 — next-gen sorbent chemistry targeting
+      ~1,800 kWh/tonne energy intensity vs current ~2,650. No public
+      performance data yet. Plant 2 FID pending.
+
+  - id: co2-pipeline-operations
+    name: CO2 pipeline network operations
+    status: operational
+    miles: 1600
+    primary_use: eor-delivery
+    secondary_use: sequestration
+    replaceability: decades       # Hard moat; 30+ years to replicate
+    supports_it_capability: co2-pipeline-scada
+    dependencies:
+      - pipeline-scada-system
+    notes: >
+      Largest CO2 pipeline network in the Permian Basin. Serves both EOR
+      delivery (existing revenue) and geological sequestration (45Q credit
+      revenue). Physical asset that underpins multiple future configurations.
+
+  - id: carbon-credit-sales
+    name: Voluntary carbon credit sales (bilateral corporate)
+    status: operational
+    buyer_type: corporate-bilateral
+    pipeline_sold_through_2030_pct: 65
+    known_buyers:
+      - Microsoft        # 500,000 tonnes multi-year
+      - Amazon           # 250,000 tonnes
+      - Airbus           # 400,000 tonnes
+      - JPMorgan         # 50,000 tonnes
+      - Palo-Alto-Networks
+      - TD-Bank
+    supports_it_capability: mrv-reporting-pipeline
+    dependencies:
+      - mrv-reporting-pipeline
+      - class-vi-permits-permian
+    notes: >
+      Revenue model depends on 45Q credit + corporate offtake price.
+      65% of STRATOS capacity pre-sold through 2030. Pricing not publicly
+      disclosed; analyst estimates ~$250-350/tonne.
+
+  # ── Capabilities not yet started (referenced by configurations) ───────────
+
+  - id: nexus-external-product
+    name: Nexus as a commercial SaaS product for external operators
+    status: not-started
+    blocks_configuration: loe-7-autonomous-operator
+    estimated_lead_time_months: 18-24
+    decision_gate: strategic      # Requires leadership authorization
+    notes: >
+      Nexus is currently single-tenant internal tooling. Productizing it
+      requires multi-tenant architecture, external API, SOC 2 certification,
+      customer success function, and a pricing model. The 18-24 month lead
+      time matches the time to LOE floor — investment decision needed now.
+
+  - id: hyperscaler-bd-function
+    name: Enterprise sales for hyperscaler infrastructure contracts
+    status: not-started
+    blocks_configuration: solar-30-datacenter-colocation
+    estimated_lead_time_months: 12-18
+    notes: >
+      Selling 15-year power + carbon removal infrastructure contracts to
+      Microsoft, Google, Amazon facilities teams is a different sales motion
+      than selling carbon credits bilaterally. Requires senior hires from
+      infrastructure / cloud sector.
+
+  - id: industrial-co2-sales
+    name: Merchant CO2 sales to industrial buyers
+    status: not-started
+    blocks_configuration: dac-200-industrial-co2-supplier
+    estimated_lead_time_months: 12-18
+    notes: >
+      Requires industrial CO2 quality certification, liquefaction infrastructure
+      at pipeline termini (18-24 month capital project), and a commodity sales
+      function. Not urgent — DAC $200/tonne threshold is 2032-2037.
+
+  - id: dac-technology-licensing
+    name: DAC technology licensing and EPC contracting
+    status: not-started
+    blocks_configuration: plant2-30lr-gigascale-buildout
+    estimated_lead_time_months: 12-18
+    decision_gate: strategic
+    notes: >
+      Wait for Plant 2 FID to confirm learning rate before building. If Plant 2
+      capex implies >30% learning rate, start immediately after announcement.

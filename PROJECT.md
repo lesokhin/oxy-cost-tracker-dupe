@@ -77,7 +77,19 @@ oxy-cost-tracker/
 ├── scripts/
 │   └── md-to-pptx.js                  ← Converts MARP .md to editable .pptx (node script)
 │
-├── research/
+├── operating-model/                   ← Operating Model as Code
+│   ├── README.md                      ← Concept, traceability chain, update protocol
+│   ├── current/                       ← Current state declarations
+│   │   ├── capabilities.yaml          ← Business capabilities with measurable attributes
+│   │   ├── assets.yaml                ← Physical assets, IP, and structural moats
+│   │   ├── it-capabilities.yaml       ← IT capabilities linked to business capabilities
+│   │   ├── services.yaml              ← Core IT services and their constraints
+│   │   └── infrastructure.yaml        ← Thin layer; references IaC repos
+│   ├── schema/
+│   │   └── it-capability.schema.yaml  ← Schema reference for all YAML files
+│   └── plans/                         ← Generated transition plans
+│       └── README.md                  ← Convention and index for plan files
+│
 │   └── sources.md                     ← Primary sources and search queries for each factor
 │
 ├── updates/                           ← Dated research logs written by Claude Code
@@ -89,7 +101,9 @@ oxy-cost-tracker/
         ├── update-factor.md           ← Update a single named factor
         ├── check-thresholds.md        ← Print current threshold status table (no new research)
         ├── explore-configurations.md  ← Generate or review configurations for a threshold
-        └── generate-executive-briefing.md  ← Generate MARP executive presentation
+        ├── generate-executive-briefing.md  ← Generate MARP executive presentation
+        ├── generate-pptx.md           ← Convert MARP .md to editable .pptx
+        └── plan-transition.md         ← Compute OM diff and write transition plan
 ```
 
 ---
@@ -214,6 +228,39 @@ Generates a MARP executive presentation from the current state of all configurat
 **`generate-pptx.md`** — `/generate-pptx`
 Converts `presentations/oxy-executive-briefing.md` to an editable `.pptx` using the `scripts/md-to-pptx.js` Node.js script. All text, tables, and layout are native PowerPoint objects — fully selectable and editable. Designed for pasting into a corporate template using "Use Destination Theme" in PowerPoint. Requires pptxgenjs: `npm install -g pptxgenjs`.
 
+**`plan-transition.md`** — `/plan-transition [configuration-id]`
+The core Operating Model as Code command. Reads current state from all `operating-model/current/` YAML files, reads target state from the specified configuration's YAML frontmatter, computes the structural diff, identifies the critical path, calculates the readiness verdict (comparing lead time to time-to-threshold), and writes a dated plan file to `operating-model/plans/`. Flags decision gates that require leadership authorization before execution. Run with `all` to generate plans for all approaching configurations and a portfolio-level summary of resource conflicts and parallel opportunities.
+
+---
+
+### `operating-model/`
+
+This directory implements Operating Model as Code — declarative specifications of current and target operating model state that make the diff between them computable.
+
+**`README.md`**
+Explains the IaC analogy, the directory structure, the traceability chain from business bet to infrastructure, the update protocol, and the key constraint fields (`tenancy: single`, `external_api: false`) in `services.yaml` that block specific configurations.
+
+**`current/capabilities.yaml`**
+Declares what Oxy can currently do at the business level, with measurable attributes (coverage percentages, LOE impact, production uplift). Each capability has a `status` (operational / partial / not-started), links to its supporting IT capability, and notes on deployment progress. Also declares capabilities not yet started that are required by configurations, making gaps explicit and computable.
+
+**`current/assets.yaml`**
+Declares Oxy's physical assets, IP, and structural moats with `replaceability` ratings and notes on which configurations depend on each asset. The PI historian dataset is declared here as a `competitive_moat: true` asset, linking it to the Nexus licensing configuration's durability argument.
+
+**`current/it-capabilities.yaml`**
+Declares what IT can currently deliver with measurable SLOs — latency, availability, model accuracy, sensor coverage. Each IT capability links upward to a business capability (`supports_business_capability`) and downward to services (`depends_on_services`). Also declares IT capabilities not yet built that are required by configurations, with lead times and critical path flags. The `class-vi-permits-non-permian` and `thermal-integration-engineering` capabilities here are what block the solar-30-datacenter-colocation configuration.
+
+**`current/services.yaml`**
+Declares core IT services with their key constraints. The most important entry is `nexus-core-platform` with `tenancy: single` and `external_api: false` — these two fields are what block the `loe-7-autonomous-operator` configuration from executing. When either field changes (Nexus is productized), update this file and re-run `/plan-transition loe-7`. Also documents the `federated-learning-pipeline` service as a not-yet-built option for protecting the PI historian training data when Nexus is opened to external customers.
+
+**`current/infrastructure.yaml`**
+Thin layer declaring infrastructure nodes and their constraints. The `field-edge-compute` node's `constraint: intermittent-connectivity` field is what determined the autonomous lift architecture — models run locally at edge when connectivity drops. The `non-permian-dac-site-infrastructure` entry is declared as not-started, making the gap for the solar-30 configuration explicit.
+
+**`schema/it-capability.schema.yaml`**
+Human-readable schema reference for all YAML files. Documents required and optional fields for each file type, status enumerations, and the specific field values (`tenancy: single`, `decision_gate: strategic`, `critical_path: true`) that trigger automated actions in the `/plan-transition` command.
+
+**`plans/README.md`**
+Documents the naming convention for plan files, what each plan contains, when to generate a plan, and an index table that grows as Claude Code generates plans. Plans older than 6 months should be reviewed and regenerated if factor data has changed materially.
+
 ---
 
 ### `presentations/`
@@ -286,7 +333,19 @@ or
 ```
 Run this any time you want Claude Code to assess whether existing configurations are current and whether any new ones should be generated given the latest cost data.
 
-**To generate the executive presentation**
+**To generate a transition plan for an approaching configuration**
+```
+/plan-transition loe-7
+/plan-transition solar-30
+/plan-transition 45q-cut
+```
+Or for all approaching configurations at once:
+```
+/plan-transition all
+```
+Plans are written to `operating-model/plans/` with a dated filename.
+Each plan includes the business and IT diff, critical path, readiness verdict,
+and a sequenced monthly action plan.
 ```
 /weekly-scan
 /explore-configurations all

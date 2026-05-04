@@ -1,0 +1,210 @@
+# operating-model/current/it-capabilities.yaml
+# IT capabilities: what IT can currently deliver, with measurable SLOs.
+# Each capability links upward to a business capability and downward to services.
+# Last reviewed: May 2026
+
+it_capabilities:
+
+  # ── Upstream / Permian IT ──────────────────────────────────────────────────
+
+  - id: nexus-well-surveillance
+    name: Exception-based well surveillance (Nexus)
+    status: operational
+    supports_business_capability: exception-based-surveillance
+    slo:
+      alert_latency_p99: 2s
+      availability_pct: 99.5
+      wells_supported: 27000
+    data_inputs:
+      - id: scada-telemetry
+        frequency: real-time
+        protocol: OPC-UA
+        sites: ~400
+      - id: production-historian
+        frequency: 15min
+        protocol: PI-AF
+    data_outputs:
+      - id: anomaly-alerts
+        consumers: [well-analysts, production-engineers]
+        channel: microsoft-teams-integration
+    depends_on_services:
+      - nexus-core-platform
+      - ml-inference-engine
+      - scada-integration-layer
+    deployment: hybrid            # Edge sensors + central Azure compute
+    external_api: false
+    notes: >
+      Microsoft Teams integration delivers alerts directly to engineers'
+      workflow. Exception-based model means engineers review flagged anomalies
+      rather than monitoring all wells. Enables 2x span-of-control per engineer.
+
+  - id: autonomous-lift-optimization
+    name: Autonomous artificial lift setpoint control
+    status: operational
+    supports_business_capability: autonomous-artificial-lift
+    slo:
+      setpoint_update_frequency: 4hr
+      model_accuracy: ">95% vs manual benchmark"
+      wells_under_autonomous_control: 1300   # gas lift; ESP partial
+    data_inputs:
+      - id: downhole-pressure-gauges
+        frequency: 1min
+      - id: surface-flowrates
+        frequency: continuous
+      - id: gas-injection-rates
+        frequency: continuous
+    data_outputs:
+      - id: lift-setpoints
+        consumers: [field-control-systems]
+        channel: scada-writeback         # Writes directly to field equipment
+    depends_on_services:
+      - ml-inference-engine
+      - nexus-core-platform
+      - historian-api
+    deployment: central-compute-with-scada-writeback
+    notes: >
+      Neural-net models write setpoints directly to SCADA — no human in loop
+      for routine adjustments. Multirate test automation for gas lift wells
+      (1,300 wells) delivers ~2% production uplift consistently. ESP models
+      cover partial fleet; full ESP autonomous control in progress.
+
+  - id: predictive-maintenance-engine
+    name: Predictive maintenance for surface equipment
+    status: operational
+    supports_business_capability: predictive-maintenance
+    slo:
+      detection_lead_time: ">5 days before failure (target)"
+      false_positive_rate: "<15%"
+    data_inputs:
+      - id: vibration-sensors
+        frequency: 1min
+      - id: motor-current-data
+        frequency: 1min
+      - id: maintenance-history
+        frequency: event-driven
+      - id: drone-inspection-images
+        frequency: periodic
+        technology: AI-camera-corrosion-detection
+    data_outputs:
+      - id: maintenance-alerts
+        consumers: [field-maintenance-teams, operations-engineers]
+    depends_on_services:
+      - ml-inference-engine
+      - asset-registry
+      - scada-integration-layer
+    deployment: central-compute
+    notes: >
+      Liquid loading detection most mature application — reduces response from
+      15 days to 2-3 days per event. Drone-based AI corrosion detection
+      supplements sensor data for visual inspection findings.
+
+  # ── Low Carbon Ventures IT ────────────────────────────────────────────────
+
+  - id: dac-plant-control
+    name: STRATOS DAC plant control and monitoring
+    status: partial               # Commissioning; not yet at full operational maturity
+    supports_business_capability: dac-plant-operations
+    slo:
+      uptime_pct: 95              # Target; not yet validated at full scale
+      co2_capture_tracking: real-time
+      mrv_data_export: automated
+    data_inputs:
+      - id: process-sensors
+        frequency: 1sec
+        sensor_count: ~4000       # Across STRATOS facility
+      - id: solar-generation-data
+        frequency: 1min
+        source: 145MW-dedicated-array
+      - id: co2-capture-rate
+        frequency: continuous
+    data_outputs:
+      - id: mrv-reports
+        consumers: [epa-reporting, credit-registries, corporate-buyers]
+        frequency: monthly
+      - id: operational-dashboard
+        consumers: [lcv-operations-team, executive-reporting]
+    depends_on_services:
+      - dcs-distributed-control-system
+      - mrv-reporting-pipeline
+      - energy-management-system
+    deployment: on-premise-stratos
+    notes: >
+      DCS is air-gapped from corporate network except for monitoring feeds.
+      MRV pipeline is mission-critical — credit revenue depends on verified
+      capture data. EPA subpart RR framework uncertainty (see 45q-policy.md)
+      creates ongoing compliance risk for this capability.
+
+  - id: co2-pipeline-scada
+    name: CO2 pipeline monitoring and control
+    status: operational
+    supports_business_capability: co2-pipeline-operations
+    slo:
+      availability_pct: 99.9
+      leak_detection_response_min: 15
+    data_inputs:
+      - id: pipeline-pressure-sensors
+        frequency: continuous
+        coverage: full-1600-mile-network
+      - id: flow-meters
+        frequency: continuous
+    data_outputs:
+      - id: pipeline-status
+        consumers: [pipeline-operations, co2-scheduling]
+      - id: leak-detection-alerts
+        consumers: [safety-team, operations-control-room]
+    depends_on_services:
+      - pipeline-scada-system
+      - leak-detection-analytics
+    deployment: hybrid            # Field RTUs + central control room
+
+  # ── IT capabilities not yet built (referenced by configurations) ───────────
+
+  - id: nexus-multi-tenant-architecture
+    name: Nexus refactored for multi-tenancy
+    status: not-started
+    blocks_configuration: loe-7-autonomous-operator
+    current_state: single-tenant-internal
+    required_state: multi-tenant-saas
+    lead_time_months: 18
+    critical_path: true
+    changes_required:
+      - row-level-security or schema-isolation per tenant
+      - external-REST-API with authentication and rate limiting
+      - tenant-specific model training pipelines (federated or isolated)
+      - usage metering for billing
+      - customer data onboarding toolkit (OPC-UA connector, PI connector)
+
+  - id: security-architecture-external
+    name: Security posture for external customer data
+    status: not-started
+    blocks_configuration: loe-7-autonomous-operator
+    lead_time_months: 12
+    changes_required:
+      - SOC 2 Type II certification
+      - penetration testing program
+      - customer data isolation audit
+      - secrets management overhaul
+
+  - id: class-vi-permits-non-permian
+    name: EPA Class VI permits outside Permian Basin
+    status: not-started
+    blocks_configuration: solar-30-datacenter-colocation
+    target_geographies:
+      - Northern Virginia (data center hub; geology uncertain)
+      - Phoenix Arizona (major data center hub)
+      - Central Iowa (major data center hub; geology favorable)
+    lead_time_months: 24-36       # Non-Permian regulators less experienced
+    critical_path: true
+    notes: >
+      This is the long pole for the datacenter colocation configuration.
+      Applications must be filed in 2026 given 2028 solar threshold projection.
+
+  - id: thermal-integration-engineering
+    name: Data center waste heat integration with DAC thermal cycle
+    status: not-started
+    blocks_configuration: solar-30-datacenter-colocation
+    lead_time_months: 18-24
+    potential_benefit: 20-30% reduction in DAC thermal energy requirement
+    notes: >
+      Waste heat from data center servers could feed DAC regeneration cycle.
+      Requires engineering validation at pilot scale before commercial design.

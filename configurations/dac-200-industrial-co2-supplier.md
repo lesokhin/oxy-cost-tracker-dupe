@@ -1,3 +1,56 @@
+---
+id: dac-200-industrial-co2-supplier
+trigger:
+  factor: dac-capture-cost
+  threshold: 200
+  unit: $/tonne
+  proximity: far
+
+requires_capabilities:
+  - id: industrial-co2-sales
+    status: not-started
+    lead_time_months: "12-18"
+    critical_path: false
+    build_or_acquire: build
+  - id: co2-liquefaction-operations
+    status: not-started
+    lead_time_months: "18-24"
+    critical_path: true
+    build_or_acquire: build
+
+it_requires:
+  - id: co2-commodity-trading-system
+    name: CO2 commodity sales, scheduling, and logistics platform
+    current_state: none
+    required_state: commodity-sales-management-system
+    critical_path: false
+    lead_time_months: "12"
+    changes:
+      - Customer contract management and invoicing
+      - CO2 delivery scheduling and pipeline capacity allocation
+      - Quality certification tracking (food-grade, industrial-grade)
+      - Integration with liquefaction operations systems
+  - id: co2-quality-monitoring
+    name: Continuous CO2 purity and quality monitoring for industrial delivery
+    current_state: capture-verification-only
+    required_state: customer-grade-quality-assurance
+    critical_path: false
+    lead_time_months: "9-12"
+    changes:
+      - In-line analyser integration at delivery points
+      - Certificate of analysis generation per delivery
+      - Customer-facing quality reporting portal
+
+om_readiness: not-started
+decision_gate: none
+start_transition_by: "2029"
+notes: >
+  DAC threshold ~2032-2037. No urgency for operating model transition today.
+  Commercial relationship-building with industrial CO2 buyers (qualifying Oxy
+  as a supplier, understanding specs and reliability requirements) should begin
+  ~2029. IT systems lead time of 12-18 months means engineering can start ~2030.
+---
+
 # Oxy as merchant CO2 supplier to industrial emitters
 
 ## Trigger threshold

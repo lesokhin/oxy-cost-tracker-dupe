@@ -1,3 +1,50 @@
+---
+id: 45q-cut-eor-pivot
+trigger:
+  factor: 45q-policy
+  threshold: 130
+  unit: $/tonne (geologic storage credit)
+  proximity: approaching
+
+requires_capabilities:
+  - id: co2-flow-routing-flexibility
+    status: partial
+    lead_time_months: "6-9"
+    critical_path: false
+    build_or_acquire: build
+    notes: Physical pipeline routing partially in place; control system flexibility needed
+
+it_requires:
+  - id: co2-flow-optimisation-system
+    name: Real-time CO2 flow routing optimiser (sequestration vs EOR)
+    current_state: manual-routing-decisions
+    required_state: automated-economics-driven-routing
+    critical_path: false
+    lead_time_months: "6-9"
+    changes:
+      - Real-time economics engine comparing 45Q credit vs EOR revenue per tonne
+      - Pipeline control system integration for automated flow redirection
+      - EOR injection scheduling system update
+  - id: offtake-contract-review-system
+    name: Legal review and playbook for corporate offtake contract modification
+    current_state: none
+    required_state: contract-modification-playbook-ready
+    critical_path: true
+    lead_time_months: "2"
+    notes: >
+      This is a 60-day legal review task, not an IT build. Listed here because
+      it is the critical path item and must be completed before a 45Q cut occurs.
+      Once the playbook exists, execution of the pivot takes weeks not months.
+
+om_readiness: partially-in-place
+decision_gate: none
+start_transition_by: "immediate"
+notes: >
+  45Q proposals at $36-130/tonne are actively circulating. The offtake contract
+  legal review (2-month task) should already be underway. This is the only
+  configuration where the start_transition_by is immediate.
+---
+
 # CO2-EOR pivot: retreat to enhanced oil recovery as primary carbon revenue
 
 ## Trigger threshold

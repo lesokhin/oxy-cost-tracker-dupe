@@ -1,0 +1,139 @@
+# operating-model/current/assets.yaml
+# Physical assets, intellectual property, and structural moats.
+# These are the durable inputs that configurations are built around.
+# Last reviewed: May 2026
+
+assets:
+
+  # ── Physical / subsurface ─────────────────────────────────────────────────
+
+  - id: permian-acreage
+    name: Permian Basin net acreage
+    quantity_acres: 2800000
+    type: subsurface-mineral-rights
+    primary_use: hydrocarbon-production
+    secondary_use: co2-storage-potential
+    key_sub-positions:
+      - Midland Basin (legacy + CrownRock 2024)
+      - Delaware Basin
+    acquisition_note: >
+      CrownRock acquisition 2024 added ~200,000 net acres of high-margin
+      Midland Basin inventory. Integration ongoing.
+    replaceability: high-cost    # Acquirable but at significant premium
+
+  - id: co2-pipeline-network
+    name: CO2 pipeline network
+    miles: 1600
+    geography: permian-basin-texas
+    primary_use: eor-co2-delivery
+    secondary_use: dac-co2-transport-sequestration
+    year_built: 1970s-2000s      # Decades of construction
+    replaceability: decades      # Hard moat — 30+ years to replicate at this scale
+    configurations_dependent:
+      - dac-200-industrial-co2-supplier
+      - solar-30-datacenter-colocation    # for sequestration volumes
+      - 45q-cut-eor-pivot
+    notes: >
+      Most significant structural moat in the company. No competitor can
+      replicate this network on any near-term timeline. Serves both existing
+      EOR business and future DAC/sequestration configurations.
+
+  - id: stratos-plant
+    name: STRATOS DAC facility
+    location: Ector County, Texas
+    capex_bn: 1.3
+    capacity_tonne_yr_nameplate: 500000
+    capacity_tonne_yr_phase1: 250000
+    solar_mw_dedicated: 145
+    status: commissioning         # Phase 1 entering commissioning Q2 2026
+    class_vi_permits: permian-basin
+    technology: liquid-solvent-agw
+    replaceability: 5-7 years    # Time to build equivalent from scratch
+    notes: >
+      First commercial-scale liquid-solvent DAC plant in the world. The
+      reference plant — operational track record here determines ability to
+      win hyperscaler contracts and license technology.
+
+  - id: class-vi-permits-permian
+    name: EPA Class VI injection permits — Permian Basin
+    status: operational
+    geography: permian-basin-texas
+    notes: >
+      Geological sequestration permits for CO2 in Permian Basin formations.
+      Texas has well-established permitting process; permits obtainable in
+      12-18 months. Non-Permian geographies (Virginia, Arizona) are a gap
+      blocking the solar-30-datacenter-colocation configuration.
+
+  # ── Intellectual property ─────────────────────────────────────────────────
+
+  - id: carbon-engineering-ip
+    name: Carbon Engineering liquid-solvent DAC IP
+    acquisition_cost_bn: 1.1
+    acquisition_year: 2023
+    technology: agw-liquid-solvent    # Air contactor + regeneration cycle
+    energy_intensity_kwh_per_tonne: 2650
+    status: operational
+    replaceability: 5-10 years    # Time for a competitor to develop equivalent
+    notes: >
+      The production technology for STRATOS. Well-understood process chemistry.
+      Primary limitation is energy intensity — why Holocene was acquired.
+
+  - id: holocene-ip
+    name: Holocene Carbon next-generation sorbent IP
+    acquisition_year: 2025
+    technology: next-gen-liquid-sorbent
+    energy_intensity_target_kwh_per_tonne: 1800   # vs 2650 current
+    status: development
+    public_performance_data: false    # No confirmed data yet
+    replaceability: 3-5 years
+    notes: >
+      If Holocene delivers on energy intensity target, combined with solar at
+      $30/MWh, DAC energy cost drops from ~$159/tonne to ~$54/tonne. This is
+      the most important unresolved technology question in the project.
+
+  - id: nexus-platform-ip
+    name: Nexus well management platform
+    type: proprietary-software
+    wells_managed: 27000
+    status: operational
+    tenancy: single              # Internal use only — key constraint
+    external_api: false          # Blocks loe-7-autonomous-operator config
+    training_data_records: 50B+  # Time-series production records in PI historian
+    replaceability: 5-7 years    # Time to train equivalent models from scratch
+    notes: >
+      The PI historian dataset is the real moat — not the software itself.
+      50B+ time-series records represent a decade of Permian production behavior.
+      A competitor starting today cannot replicate this dataset before 2035.
+      This data must be treated as a protected trade secret if Nexus is
+      ever productized for external customers.
+
+  - id: pi-historian-data
+    name: OSIsoft PI production historian dataset
+    type: operational-data-asset
+    records: 50B+
+    time_span_years: 10+
+    content: >
+      Well production rates, artificial lift parameters, equipment sensor
+      readings, failure events, maintenance history, and intervention outcomes
+      across 27,000+ Permian Basin wells.
+    replaceability: decade+      # Cannot be reconstructed without operating at scale
+    competitive_moat: true
+    notes: >
+      Training data for all Nexus ML models. The reason the predictive
+      maintenance and autonomous lift models outperform vendor alternatives —
+      they were trained on Oxy's own operational history, not generic datasets.
+      This asset underpins the loe-7-autonomous-operator configuration's durability.
+
+  # ── Capital / financial ───────────────────────────────────────────────────
+
+  - id: berkshire-relationship
+    name: Berkshire Hathaway equity stake and relationship
+    stake_pct: ~28
+    nature: strategic-anchor-shareholder
+    implications:
+      - Implied acquisition option if Oxy chooses to be taken private
+      - Significant capital available for strategic moves if authorized
+      - Reputation signal for infrastructure financing discussions
+    notes: >
+      Not a financial instrument Oxy controls, but a structural fact that
+      affects financing options and strategic flexibility.

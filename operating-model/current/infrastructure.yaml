@@ -1,0 +1,95 @@
+# operating-model/current/infrastructure.yaml
+# Thin infrastructure layer — references IaC repos rather than duplicating them.
+# Purpose: establish traceability from services down to infrastructure, and
+# record structural constraints that shape IT capability design decisions.
+# Last reviewed: May 2026
+
+infrastructure:
+
+  - id: central-compute-azure
+    type: cloud
+    provider: azure
+    primary_region: us-south-central   # Closest to Permian Basin operations
+    secondary_region: us-east-2        # DR
+    iac_repo: internal/azure-infra-tf  # Terraform repo (internal)
+    workloads:
+      - nexus-core-platform
+      - ml-inference-engine
+      - mrv-reporting-pipeline
+      - historian-api
+      - nexus-external-api            # (not yet built — placeholder)
+    notes: >
+      Primary compute home for all digital operations workloads.
+      us-south-central chosen for latency to Permian field sites.
+      GPU instances provisioned for ML inference; auto-scaling for
+      real-time anomaly detection load spikes.
+
+  - id: field-edge-compute
+    type: edge
+    sites: ~400
+    form_factor: ruggedized-industrial-pc
+    operating_system: linux-hardened
+    connectivity:
+      primary: cellular-4g-lte
+      backup: satellite
+    constraint: intermittent-connectivity
+    workloads:
+      - scada-integration-layer (edge nodes)
+      - cached-ml-models (autonomous lift, liquid loading)
+    notes: >
+      Intermittent connectivity is a hard design constraint. ML models
+      must be cached locally and able to run inference without cloud
+      connection. Model updates pushed during connectivity windows.
+      This constraint determined the current autonomous lift architecture —
+      setpoints computed at edge when connection drops.
+
+  - id: stratos-on-premise
+    type: on-premise
+    location: Ector County, Texas
+    connectivity: dedicated-fiber-to-azure
+    air_gapped_systems:
+      - dcs-distributed-control-system  # Safety requirement
+    monitored_systems:
+      - energy-management-system
+      - process-sensors-feed
+    workloads:
+      - dcs-distributed-control-system
+      - energy-management-system
+      - local-mrv-data-collection
+    notes: >
+      DCS is air-gapped per industrial safety standards. One-way data
+      diodes extract telemetry to Azure without creating an attack surface
+      on the control system. Fiber to Azure for low-latency MRV data
+      transmission and remote monitoring dashboards.
+
+  - id: pipeline-control-rooms
+    type: on-premise
+    locations: [Midland TX, Odessa TX]
+    workloads:
+      - pipeline-scada-system
+      - pipeline-control-interface
+    connectivity: dedicated-mpls-to-central-compute
+    notes: >
+      Pipeline SCADA control rooms require dedicated redundant connectivity.
+      No public internet exposure. Operator workstations on isolated network
+      segment with one-way feeds to corporate monitoring.
+
+  # ── Infrastructure gaps for future configurations ─────────────────────────
+
+  - id: non-permian-dac-site-infrastructure
+    type: planned
+    status: not-started
+    required_by_configuration: solar-30-datacenter-colocation
+    geographies:
+      - Northern Virginia
+      - Phoenix Arizona
+      - Central Iowa
+    requirements:
+      - Local fiber connectivity for DCS monitoring
+      - Regional Azure presence for low-latency control
+      - Dedicated solar interconnection
+      - Class VI injection site connectivity
+    notes: >
+      Does not exist yet. Building out infrastructure in non-Permian geographies
+      requires site selection, utility agreements, and regulatory coordination
+      that run in parallel with Class VI permitting (the critical path item).
