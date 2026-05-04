@@ -6,15 +6,15 @@ paginate: true
 style: |
   section {
     font-family: 'Segoe UI', Arial, sans-serif;
-    font-size: 28px;
+    font-size: 20px;
   }
-  h1 { color: #E8A020; font-size: 42px; }
-  h2 { color: #E8A020; font-size: 34px;
+  h1 { color: #E8A020; font-size: 36px; }
+  h2 { color: #E8A020; font-size: 28px;
        border-bottom: 2px solid #E8A020;
-       padding-bottom: 8px; }
-  table { font-size: 22px; width: 100%; }
-  th { background: #E8A020; color: #000; padding: 6px 12px; }
-  td { padding: 6px 12px; }
+       padding-bottom: 6px; }
+  table { font-size: 16px; width: 100%; }
+  th { background: #E8A020; color: #000; padding: 4px 10px; }
+  td { padding: 4px 10px; }
   .cols { display: grid;
           grid-template-columns: 1fr 1fr;
           gap: 2rem;
@@ -196,13 +196,11 @@ This is a defensive reconfiguration. It preserves Oxy's ability to keep STRATOS 
 
 ## ⚠ The 60-day legal review that must precede any 45Q vote
 
-The EOR pivot takes 3–6 months to execute once triggered. The physical infrastructure is already in place — the 1,600-mile CO2 pipeline connects STRATOS to EOR fields today.
+The EOR pivot takes 3–6 months to execute once triggered. The physical infrastructure is ready — the 1,600-mile CO2 pipeline connects STRATOS to EOR fields today.
 
-The blocking item is not operational. It is contract renegotiation: existing offtake agreements with Microsoft, Amazon, Airbus, AT&T, JPMorgan, and Bain & Company each contain modification rights, termination clauses, force majeure provisions, and penalty structures.
+The blocking item is contract renegotiation. Offtake agreements with Microsoft, Amazon, Airbus, AT&T, JPMorgan, and Bain & Company each contain modification rights, termination clauses, and penalty structures governing whether CO2 volumes can be redirected. A full legal review of all 1PointFive contracts takes ~60 days.
 
-These must be understood before CO2 volumes can be redirected. A full legal review of all 1PointFive offtake contracts takes approximately 60 days.
-
-This review must exist before a 45Q vote — not after. Once a cut is enacted, every counterparty's legal team activates simultaneously. Oxy's negotiating position is strongest before the cut, when counterparties cannot predict whether it will occur.
+This review must exist before a 45Q vote — not after. Once a cut is enacted, every counterparty's legal team activates simultaneously. Oxy's negotiating position is strongest before the cut.
 
 **Current status:** Physical infrastructure in place. Offtake contract review: not yet initiated.
 
@@ -214,24 +212,22 @@ This review must exist before a 45Q vote — not after. Once a cut is enacted, e
 <div>
 
 **Plant 2 capex → >30% learning rate**
-Threshold: Plant 2 capex <$900M vs. STRATOS $1.3B
-Proximity: ⚫ No data — FID not yet announced
-Positive context: DOE $500M grant restored April 18, 2026; Jackson (former LCV head) becoming CEO June 1
+Threshold: <$900M vs. STRATOS $1.3B | Proximity: ⚫ No data
+DOE $500M grant restored April 18; Jackson (LCV head) becomes CEO June 1
 
-If learning rate exceeds 30%, Oxy restructures 1PointFive as a technology licensor and EPC contractor. Revenue: $50–100M license fee + 10–15% EPC margin + $20–30M/year O&M per plant at scale.
+If LR exceeds 30%, Oxy restructures 1PointFive as a technology licensor + EPC contractor. Revenue: $50–100M license fee + 10–15% EPC margin + $20–30M/year O&M.
 
-**Wait for FID. Start operating model transition immediately after if LR ≥30% confirmed.** Lead time: 12–18 months post-FID.
+**Wait for FID.** Start OM transition immediately after if LR ≥30% confirmed. Lead time: 12–18 months post-FID.
 
 </div>
 <div>
 
 **DAC cost → <$200/tonne**
-Threshold: ~$450/tonne today → $200/tonne
-Proximity: 🟢 Far (~4–6 capacity doublings; ~2032–2037)
+Threshold: ~$450/tonne today | Proximity: 🟢 Far (~2032–2037)
 
-When capture cost reaches $200/tonne, the 1,600-mile Permian CO2 pipeline becomes a merchant distribution asset. Oxy sells DAC CO2 as a commodity to industrial buyers at $150–250/tonne — no voluntary carbon market required.
+At $200/tonne, the 1,600-mile Permian CO2 pipeline becomes a merchant distribution asset. Oxy sells DAC CO2 to industrial buyers at $150–250/tonne — no voluntary carbon market required.
 
-**Do not start the operating model transition yet.** Begin commercial relationship-building with industrial CO2 buyers in ~2029. The pipeline network is the moat — no competitor can replicate it, so first-mover urgency is lower than for time-sensitive configurations.
+**Do not start the OM transition yet.** Begin industrial CO2 buyer relationships in ~2029. The pipeline is the moat — no competitor can replicate it, so first-mover urgency is lower.
 
 </div>
 </div>

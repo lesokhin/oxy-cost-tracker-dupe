@@ -112,11 +112,17 @@ function parseSlide(raw) {
     .trim();
 
   // Detect two-column layout (CSS grid div pattern from MARP command)
-  const twoCol = body.match(
-    /<div[^>]*class=["']cols["'][^>]*>([\s\S]*?)<\/div>/
-  );
-  const leftCol  = twoCol ? extractDivContent(twoCol[1], 0) : null;
-  const rightCol = twoCol ? extractDivContent(twoCol[1], 1) : null;
+  // Use the opening tag position, not a lazy match — the lazy match stops at the
+  // first inner </div> and gives extractDivContent incomplete HTML.
+  let leftCol = null, rightCol = null;
+  const colsTagMatch = body.match(/<div[^>]*class=["']cols["'][^>]*>/);
+  if (colsTagMatch) {
+    const afterCols = body.slice(
+      body.indexOf(colsTagMatch[0]) + colsTagMatch[0].length
+    );
+    leftCol  = extractDivContent(afterCols, 0);
+    rightCol = extractDivContent(afterCols, 1);
+  }
 
   // Detect table
   const tableMatch = body.match(/((?:\|.+\|\n?)+)/);
@@ -325,18 +331,26 @@ function addContentSlide(pres, slide, index, total) {
 
   // Table slide
   else if (slide.tableData && slide.tableData.length > 1) {
-    addTable(s, slide.tableData, T.margin, bodyTop, bodyW, bodyH);
-    // Any body text above the table
     if (slide.plainBody && !slide.plainBody.match(/\|/)) {
-      addBodyText(s, slide.plainBody, T.margin, bodyTop, bodyW, 0.5);
+      // Stack: intro text above, table below
+      const introH = 0.55;
+      addBodyText(s, slide.plainBody, T.margin, bodyTop, bodyW, introH);
+      addTable(s, slide.tableData, T.margin, bodyTop + introH + 0.08, bodyW, bodyH - introH - 0.08);
+    } else {
+      addTable(s, slide.tableData, T.margin, bodyTop, bodyW, bodyH);
     }
   }
 
   // Code / ASCII block
   else if (slide.codeBlock) {
-    addCodeBlock(s, slide.codeBlock, T.margin, bodyTop, bodyW, bodyH);
     if (slide.plainBody) {
-      addBodyText(s, slide.plainBody, T.margin, bodyTop, bodyW, 0.5);
+      // Stack: code block above, plain body (inline-code lines) below
+      const codeLines = (slide.codeBlock.match(/\n/g) || []).length + 1;
+      const codeH = Math.min(Math.max(codeLines * 0.21 + 0.2, 1.0), bodyH * 0.65);
+      addCodeBlock(s, slide.codeBlock, T.margin, bodyTop, bodyW, codeH);
+      addBodyText(s, slide.plainBody, T.margin, bodyTop + codeH + 0.1, bodyW, bodyH - codeH - 0.1);
+    } else {
+      addCodeBlock(s, slide.codeBlock, T.margin, bodyTop, bodyW, bodyH);
     }
   }
 
