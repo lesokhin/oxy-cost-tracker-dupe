@@ -18,7 +18,7 @@ This file is the single source of truth for which threshold values matter and wh
 | DAC capture cost (liquid solvent) | ~$450/tonne | $150/tonne (self-financing with credits alone) | Falling | 🟢 Far | May 2026 | Would remove policy dependency |
 | 45Q DAC credit | $180/tonne | $130/tonne (forces full reliance on corporate offtake) | Politically variable | 🟡 Approaching | May 2026 | Legislative proposals circulating at $36–130 range |
 | 45Q DAC credit | $180/tonne | $85/tonne (model structurally loss-making at STRATOS cost) | Politically variable | 🟡 Approaching | May 2026 | Below this, EOR revenue alone cannot bridge gap |
-| Permian LOE | $8.55/BOE | $7.00/BOE (automation floor) | Falling | 🟡 Approaching | May 2026 | 18–24 months to floor at current trajectory |
+| Permian LOE | $7.77/BOE | $7.00/BOE (automation floor) | Falling | 🔴 Near | May 2026 | Q4 2025 actual; 11% above floor; Q1 2026 pending May 5 earnings |
 | WTI crude price | ~$65/bbl | $50/bbl (upstream FCF insufficient to fund LCV) | Variable | 🟢 Far | May 2026 | Monitor quarterly vs. Oxy FCF guidance |
 | WTI crude price | ~$65/bbl | $40/bbl (below Permian breakeven; operations stressed) | Variable | 🟢 Far | May 2026 | Strip pricing and OPEC+ signals |
 | Solar LCOE (utility-scale US) | ~$60/MWh | $30/MWh (DAC energy cost drops to ~$80/tonne — removes as binding constraint) | Falling | 🟡 Approaching | May 2026 | ~2028–2030 projected; key for Plant 3+ economics |

@@ -28,6 +28,8 @@ Plant 2's capital cost relative to STRATOS ($1.3B for 500,000 t/yr) is the first
 | 2025-Q3 | Plant 2 target: FID planned, completion by mid-2026 | Oxy Q3 2025 earnings | Yahoo Finance | actual |
 | 2026-04-02 | South Texas Hub in pre-FEED; STRATOS in final commissioning | FinancialContent | finterra article | actual |
 | 2026-04-25 | Holocene Carbon acquired (liquid sorbent alternative chemistry) | EnkiAI | enkiai.com | actual |
+| 2026-04-18 | DOE $500M grant for South Texas DAC Hub formally restored after "business-viability review." Energy Secretary Chris Wright confirmed funding retained; Hydrocarbons Geothermal and Energy Office to guide fund disbursement and project execution milestones. ~$450M of $500M total remains undisbursed. (Context: DOE internal list in Oct 2025 had flagged funding for "terminate" status.) | Carbon Credits / Carbon Herald | carboncredits.com/u-s-doe-restores-carbon-capture-hub-funding-texas-and-louisiana-projects-approved/ | actual (grant status) |
+| 2026-05-01 | Oxy CEO Vicki Hollub to retire June 1, 2026; COO Richard Jackson named President and CEO. Jackson previously led Oxy's Low Carbon Ventures division — signals direct LCV strategy continuity at the CEO level. | Oxy press release / CNBC | oxy.com/news/news-releases/occidental-announces-ceo-succession/ | actual (leadership) |
 
 ## What to watch for
 When Plant 2 FID is announced, record:

@@ -34,7 +34,8 @@ This is the central cost in Oxy's LCV thesis. At ~$450/tonne today, STRATOS requ
 | 2026-02-20 | Phase 1 (250,000 t/yr) entering commissioning Q2 2026 | Energy Intelligence | energyintel.com | actual |
 | 2026-03-03 | STRATOS Phase 1 + Phase 2 both targeting Q2 2026 online; design capacity 500,000 t/yr; 3 CO2 storage wells at 4,400 ft depth; 722,000 t/yr storage capacity | Oil & Gas Journal | ogj.com (pub. Mar 3, 2026) | actual (commissioning milestone) |
 | 2026-02-19 | STRATOS EBITDA target when at full scale: $90–130M/yr; expected to reach that level in "late 2028" | Oxy Q4 2025 earnings call (Richard Jackson, COO) | alphaspread.com/security/nyse/oxy/investor-relations/earnings-call/q4-2025 | projection (Oxy management) |
-| 2026-02-19 | LCV CapEx reduced ~$250M YoY as STRATOS construction winds down; 2026 LCV capex guidance ~$100M | Oxy Q4 2025 earnings call | Oxy Q4 2025 transcript | actual (guidance) |
+| 2026-02-19 | LCV CapEx reduced ~$250M YoY as STRATOS construction winds down; 2026 LCV capex guidance ~$300–350M (implied: "~$250M lower YoY" from 2025 peak) | Oxy Q4 2025 earnings call | Oxy Q4 2025 transcript | actual (guidance) |
+| 2026-05-01 | Leadership: CEO Vicki Hollub retiring June 1; Richard Jackson (former head of LCV and current COO) named President and CEO. Jackson ran LCV through STRATOS construction — direct strategic continuity signal for DAC program. | Oxy press release / CNBC | oxy.com/news/news-releases/occidental-announces-ceo-succession/ | actual (leadership) |
 
 *Note: The $400–500/tonne figure reflects estimated operating cost at full-scale; the $1,300/tonne figure is a full-cost model including capex amortization and financing. These are not directly comparable. Oxy has not publicly disclosed its actual cost per tonne at STRATOS.*
 
@@ -47,6 +48,13 @@ This is the central cost in Oxy's LCV thesis. At ~$450/tonne today, STRATOS requ
 | 2024-05-08 | Target $400–600/tonne | Climeworks stated target | Euronews / Climeworks press release | projection |
 
 *Climeworks learning from Orca → Mammoth (9x scale increase): cost fell ~17% for a 3.17-fold capacity increase, implying ~10% learning rate per doubling. This is the only real-world learning rate data for commercial DAC.*
+
+### Academic learning rate estimates — liquid-solvent specifically
+
+| Date | Finding | Source | Reference | Type |
+|---|---|---|---|---|
+| 2024-01-01 | Liquid-solvent (KOH-Ca looping) DAC central cost estimate: $341/tCO2 at 1 Gt-CO2/yr cumulative scale (90% CI: $226–$544). Component-level O&M learning rates: 13.70%–20.61%. Less complex components (contactors, heat exchangers) have highest learning potential; mature components (compressors) near-floor. Key constraint: requires reaching Gt/yr scale — STRATOS is 0.0005 Gt/yr. | Sievert, Schmidt & Steffen, *Joule* (2024) | sciencedirect.com/science/article/abs/pii/S0040162525001404 | academic estimate |
+| 2024-01-01 | Liquid-solvent DAC energy demand range: 8.3–11.1 GJ/tCO2 as capture rate varies 40–85%. High capture rates achievable in hot/humid climates only. West Texas (STRATOS site) is hot but arid — adverse for energy efficiency vs. theoretical optimum. | ORNL / *Frontiers in Climate* (2024) | frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1394728/full | academic estimate |
 
 ## Notes and caveats
 - No confirmed Oxy-disclosed actual cost per tonne for STRATOS. All estimates are external analyst figures or modeled projections.

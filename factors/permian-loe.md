@@ -36,6 +36,7 @@ LOE is the per-barrel cost of keeping existing wells producing. It is the direct
 | 2025-Q3 | $8.11/BOE | Q3 2025 earnings call (lowest since 2021) | Yahoo Finance / Oxy Q3 2025 | actual |
 | 2025-Q4 | $7.77/BOE US domestic; $8.48/BOE total oil & gas | Oxy Q4 2025 earnings press release, Schedule 10 | oxy.com/siteassets/documents/investors/quarterly-earnings/oxy4q25earningspressrelease.pdf (pub. Feb 18, 2026) | actual |
 | 2026-Q1 | Below $7.77/BOE (qualitative) | Oxy 8-K filed April 10, 2026 — described as "materially lower LOE per BOE, lowest since 2021" | SEC EDGAR / stocktitan.net | actual (qualitative — full number pending May 5, 2026 earnings) |
+| 2026-FY | ~$8.10/BOE full-year guidance (implied: ~4% reduction from FY 2025 average of $8.35/BOE) | Oxy Q4 2025 earnings guidance, Feb 18–19, 2026 | Oxy Q4 2025 transcript / oxy.com | projection (management guidance) — note: Q1 faces seasonal headwinds (Winter Storm Fern, planned turnarounds); recovery expected in Q2 |
 
 *Note: Some sources report blended domestic LOE including non-automated assets; the $8.55 figure may reflect the automated subset. Oxy's reported domestic operating and transportation costs were $12.78/BOE in Q1 2025 (includes transport); pure LOE at $8.55 excludes transport and gathering. Use comparable metrics only.*
 

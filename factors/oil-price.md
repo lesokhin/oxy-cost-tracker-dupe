@@ -30,6 +30,8 @@ Crude price determines upstream FCF, which funds the DAC buildout. Below ~$50/bb
 | 2026-Q1 | $71.93/bbl WTI benchmark; $69.91/bbl Oxy worldwide realized | Oxy Q1 2026 preliminary 8-K | SEC EDGAR / stocktitan.net (filed Apr 10, 2026) | actual |
 | 2026-04 | ~$107/bbl monthly close; high ~$110.90/bbl | Trading Economics | tradingeconomics.com | actual — supply shock: Iran conflict / Strait of Hormuz disruption |
 | 2026-05-03 | ~$99.62/bbl spot | OilPriceAPI live | oilpriceapi.com | actual — partially unwinding on ceasefire hopes |
+| 2026-05-01 | UAE formally exited OPEC and OPEC+ effective May 1, 2026. Decision announced April 28. UAE targets 5 mb/d output by 2027 (up from ~3.4 mb/d). Structural change to OPEC+ composition. | WAM (UAE state news) / Al Jazeera | wam.ae/en/article/bzxzuh7-uae-announces-decision-exit-opec-opec+ | actual (structural) |
+| 2026-05-03 | OPEC+ (first meeting without UAE) agreed +188,000 bpd June quota increase. Largely symbolic — Strait of Hormuz physically blocking exports from Persian Gulf members. Forward strip (CME, May 3): Jun $101.94, Jul $96.54, Aug $91.56, Sep $87.39, Oct $83.92, Dec $79.53/bbl. Steep backwardation; market does NOT price return to $70/bbl in 2026. Baker Hughes: Hormuz reopening not before H2 2026. | CNBC / CME Group | cnbc.com/2026/05/03/opec-announces-188000-barrels-per-day-output-increase-.html | actual |
 
 ## Notes and caveats
 - Track WTI spot and 12-month strip price separately. Strip is more relevant for capital planning decisions.

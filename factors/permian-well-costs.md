@@ -27,6 +27,7 @@ N/A — continuous efficiency metric; flag if trend reverses
 | 2025-Q2 | -13% YoY for Oxy unconventional wells | Oxy Q2 2025 earnings | oilgasleads.com Aug 2025 | actual |
 | 2025-Q2 | Delaware Basin drilling times -20% | Oxy Q2 2025 earnings | oilgasleads.com Aug 2025 | actual |
 | 2025-Q4 | US new well capital costs down ~15% YoY; Permian specifically down ~16% YoY | Oxy Q4 2025 earnings call commentary | Oxy Q4 2025 transcript (pub. Feb 18, 2026) | actual — no per-well $/well figure disclosed |
+| 2026-FY | Additional ~7% US onshore well cost reduction expected vs. 2025. Total 2026 US onshore capex guidance down ~$400M vs. 2025. Rig count reduced by 2.5 rigs; 2 fewer frac crews. Production maintained through efficiency gains. Q1 2026 production temporarily lower due to Winter Storm Fern and planned turnarounds; recovery expected Q2. | Oxy Q4 2025 earnings call, Feb 19, 2026 | Oxy Q4 2025 transcript | projection (management guidance) |
 
 ## Notes and caveats
 - D&C cost includes drilling + completion (fracturing, casing, cementing) but NOT land/lease costs or tie-in.
