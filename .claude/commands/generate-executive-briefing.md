@@ -336,14 +336,16 @@ style: |
 
 ## Output
 
-Write to: `presentations/oxy-executive-briefing.md`
+Write to: `presentations/oxy-executive-briefing-[Mon]-[DD]-[YYYY].md` using today's date.
+Format: three-letter month capitalized, zero-padded day, four-digit year.
+Example: `presentations/oxy-executive-briefing-May-06-2026.md`
 
-Then print exactly these two commands for the user to run:
+Then print exactly these two commands for the user to run (substituting the actual dated filename):
 
 ```bash
 # Generate HTML (shareable, self-contained, no dependencies)
-marp presentations/oxy-executive-briefing.md --html --allow-local-files --output presentations/oxy-executive-briefing.html
+marp presentations/oxy-executive-briefing-May-06-2026.md --html --allow-local-files --output presentations/oxy-executive-briefing-May-06-2026.html
 
 # Generate PDF (for email or printing)
-marp presentations/oxy-executive-briefing.md --pdf --allow-local-files --output presentations/oxy-executive-briefing.pdf
+marp presentations/oxy-executive-briefing-May-06-2026.md --pdf --allow-local-files --output presentations/oxy-executive-briefing-May-06-2026.pdf
 ```

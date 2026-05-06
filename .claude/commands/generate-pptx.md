@@ -11,14 +11,18 @@ npm install -g pptxgenjs
 
 ## Steps
 
-1. Check that `presentations/oxy-executive-briefing.md` exists
-   If it does not, run `/generate-executive-briefing` first
-
-2. Run the conversion script:
+1. Find the most recent dated briefing file in `presentations/`:
    ```bash
-   node scripts/md-to-pptx.js presentations/oxy-executive-briefing.md
+   ls presentations/oxy-executive-briefing-*.md | sort | tail -1
    ```
-   Output: `presentations/oxy-executive-briefing.pptx`
+   If none exists, run `/generate-executive-briefing` first.
+   The filename format is `oxy-executive-briefing-[Mon]-[DD]-[YYYY].md`.
+
+2. Run the conversion script using that dated filename:
+   ```bash
+   node scripts/md-to-pptx.js presentations/oxy-executive-briefing-[Mon]-[DD]-[YYYY].md
+   ```
+   Output: `presentations/oxy-executive-briefing-[Mon]-[DD]-[YYYY].pptx`
 
 3. Confirm the file was created and print the file path for the user
 
