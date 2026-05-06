@@ -33,11 +33,13 @@ A declining cost curve matters less than recognizing when it crosses a threshold
 
 Tracked thresholds with current status are in `framework/thresholds.md`.
 
+**Quantify before configuring.** When a threshold is approaching, run or update the relevant simulation before generating a new configuration. The `simulations/` directory contains nine rerunnable models that measure value at risk, competitive window NPV, FCF floors, gap periods, and learning-curve self-healing timelines. A simulation finding ("$1.05B peak value at risk for a 2030 45Q elimination") is more useful than a qualitative proximity assessment alone, and it anchors the operating model urgency calculation.
+
 ---
 
 ## Step 4 — Generate new configurations
 
-When a cost assumption breaks, ask what combination of assets, labor, and capital becomes newly viable. This is a creative and judgment-driven step, not a data analysis step. Record candidate configurations in `framework/thresholds.md` under the relevant threshold.
+When a cost assumption breaks, ask what combination of assets, labor, and capital becomes newly viable. This is a creative and judgment-driven step, not a data analysis step. Record candidate configurations in `configurations/` (one file per configuration using `configurations/_template.md`); update the index in `configurations/README.md` and the configuration implications section in `framework/thresholds.md`.
 
 ---
 
@@ -57,16 +59,16 @@ Cost per unit falls by a fixed percentage (the **learning rate**) every time cum
 `C(n) = C(1) × n^(-b)` where `b = log(1 - learning_rate) / log(2)`
 
 Benchmarks relevant to Oxy:
-| Technology | Learning rate | Source |
-|---|---|---|
-| Solar PV (LCOE) | 24% | PMC/NREL 2022 |
-| Li-ion batteries | ~18% | BNEF |
-| DAC liquid solvent (estimate) | 10–15% | BCG, Belfer Center |
-| DAC solid sorbent (Climeworks estimate) | 10–12% | Climeworks / BCG |
-| Nuclear / large industrial | 0–5% | Historical |
-| Permian drilling (D&C cost) | Maturing — ~8–10% in active phase | Enverus, operator filings |
+| Technology | Learning rate | Notes | Source |
+|---|---|---|---|
+| Solar PV (LCOE) | 24% long-run; currently stalled | AD/CVD and Section 232 tariffs reversed US cost curve 2024–2026; $30/MWh threshold pushed to ~2032–2035+ | NREL, Lazard, Wood Mackenzie |
+| Li-ion batteries | ~18% | Consistent; EV demand driving continuous doublings | BNEF |
+| DAC liquid solvent | **15% base case / 30% upside** | No empirical data yet — Plant 2 FID is first real measurement; simulations use 15% (base) and 30% (upside) scenarios; gap between scenarios is ~8 years to $200/tonne | BCG, Belfer Center; project scenarios |
+| DAC solid sorbent (Climeworks) | 10–12% | Separate technology curve; do not combine with Oxy/CE liquid solvent series | Climeworks / BCG |
+| Nuclear / large industrial | 0–5% | Bespoke engineering; minimal learning between units | Historical |
+| Permian drilling (D&C cost) | **~13–16% YoY currently** (was 8–10% structural rate) | Automation tailwind (route-less operations, autonomous lift, pad scaling) is accelerating above long-run structural rate; will revert toward 8–10% as automation matures | Enverus; Oxy earnings Q4 2025, Q1 2026 |
 
-DAC learning rate is the most analytically uncertain number in this project. The second plant capital cost is the first real data point. Record it immediately when available.
+DAC learning rate is the most analytically uncertain number in this project. The Plant 2 FID capex announcement is the first real data point for the liquid-solvent curve — record it immediately and cascade through `factors/dac-capture-cost.md`, `framework/thresholds.md`, and all simulations. The difference between 15% and 30% LR is the difference between DAC becoming cost-competitive in ~2042 vs. ~2034 (Simulation 2).
 
 ---
 
