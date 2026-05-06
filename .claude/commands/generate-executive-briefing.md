@@ -124,9 +124,11 @@ Write: "The Nexus productization window closes October 2027. Every month of dela
 costs $7M NPV. The decision has not been made."
 
 ### Slide 3: Two engines, eight cost bets
-Table: Engine | Factor | Current value | Threshold | Proximity | Key simulation
+Table: Engine | Factor | Current value | Threshold | Proximity | Consequence if crossed
 Include all 8 factors with their actual current values from Step 2.
-The "Key simulation" column names the simulation number that quantifies the risk at that threshold.
+The "Consequence if crossed" column states what changes for Oxy's business when that threshold is reached,
+with the simulation number in parentheses (e.g. "Nexus window opens; closes Oct 2027 (Sim 08)").
+Keep each consequence under 45 characters so it fits on one table line.
 
 ### Slide 4: From cost bet to action — the analytical chain
 ASCII diagram showing the chain:
@@ -142,9 +144,11 @@ One sentence explaining why the chain matters: the IT operating model is not a s
 concern — it is where two of six configurations either become executable or don't.
 
 ### Slide 5: Threshold status today
-Full table: Factor | Current value | Threshold | Proximity | Months to crossing | OM Plan status
+Full table: Factor | Current value | Threshold | Proximity | Consequence if crossed | OM Plan status
 Use data from Step 2 (factor files) and Step 6 (plan verdicts).
 Include proximity emojis. "OM Plan status" column uses: ⚠ CRITICAL GAP / ⚠ SHOULD START NOW / ADEQUATE LEAD TIME / WAIT / NOT YET GENERATED.
+"Consequence if crossed" column: one short phrase per factor stating what changes when the threshold is reached.
+Keep each consequence under 40 characters. Do not repeat the threshold value — state the business implication.
 
 ### Slide 6: Key simulation findings — the quantified risks
 Table: Simulation | Key number | Decision it informs
@@ -207,6 +211,7 @@ One sentence on Jackson becoming CEO and what it means for FID timing.
 ### Slide 15: Configurations with adequate lead time
 Solar-30 (datacenter colocation) and Plant2-30LR (gigascale buildout) — both on one slide or two.
 For each: proximity, threshold crossing estimate, start_transition_by date, one sentence on critical path.
+For each: include one "Miss window:" line — the consequence if the transition start date is not met.
 What to watch: Section 232 solar tariff decision (late June 2026); Plant 2 FID announcement.
 Use OM plan verdicts directly: ADEQUATE LEAD TIME and WAIT.
 

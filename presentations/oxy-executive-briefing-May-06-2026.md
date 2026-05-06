@@ -42,18 +42,18 @@ The IT operating model is where two of six configurations either become executab
 
 ---
 
-## Two engines, eight cost bets — each quantified by simulation
+## Two engines, eight cost bets — and the consequence of each crossing
 
-| Engine | Factor | Current value | Threshold | Proximity | Key sim |
+| Engine | Factor | Current value | Threshold | Proximity | Consequence if crossed |
 |---|---|---|---|---|---|
-| Permian | LOE | $7.85/BOE Q1 2026 | $7.00/BOE | 🔴 Near | Sim 08 |
-| Permian | WTI price | $71.93/bbl Q1 avg | $52/bbl | 🟢 Far | Sim 06 |
-| LCV / DAC | 45Q credit | $180/tonne | $130/tonne | 🟡 Appr. | Sim 09 |
-| LCV / DAC | 45Q floor | $180/tonne | $85/tonne | 🟡 Appr. | Sim 09 |
-| LCV / DAC | Carbon credit | ~$300/tonne | $200/tonne | 🟡 Appr. | Sim 07 |
-| LCV / DAC | DAC cost | ~$450/tonne | $200/tonne | 🟢 Far | Sim 02 |
-| LCV / DAC | Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | Sim 05 |
-| LCV / DAC | Plant 2 capex | Pending FID | <$900M | ⚫ No data | Sim 02 |
+| Permian | LOE | $7.85/BOE Q1 2026 | $7.00/BOE | 🔴 Near | Nexus window opens; closes Oct 2027 (Sim 08) |
+| Permian | WTI price | $71.93/bbl Q1 avg | $52/bbl | 🟢 Far | LCV funding exhausted; debt required (Sim 06) |
+| LCV / DAC | 45Q credit | $180/tonne | $130/tonne | 🟡 Appr. | VCM must carry full revenue gap (Sim 09) |
+| LCV / DAC | 45Q floor | $180/tonne | $85/tonne | 🟡 Appr. | STRATOS loss-making; triage activates (Sim 09) |
+| LCV / DAC | Carbon credit | ~$300/tonne | $200/tonne | 🟡 Appr. | Pivot to CORSIA compliance buyers (Sim 07) |
+| LCV / DAC | DAC cost | ~$450/tonne | $200/tonne | 🟢 Far | Industrial CO2 supplier viable at scale (Sim 02) |
+| LCV / DAC | Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | DAC energy ~$80/t; datacenter bundle viable (Sim 05) |
+| LCV / DAC | Plant 2 capex | Pending FID | <$900M | ⚫ No data | >30% LR confirmed; $200/t in 2034 not 2042 (Sim 02) |
 
 ---
 
@@ -76,16 +76,16 @@ The IT operating model is the rate-limiter: two configurations win or are forfei
 
 ## Threshold status today — four factors require action now
 
-| Factor | Current | Threshold | Proximity | Est. crossing | OM Plan |
+| Factor | Current | Threshold | Proximity | Consequence if crossed | OM Plan |
 |---|---|---|---|---|---|
-| Permian LOE | $7.85/BOE | $7.00/BOE | 🔴 Near | Q3–Q4 2026 | ⚠ CRITICAL GAP |
-| 45Q credit | $180/t | $130/t | 🟡 Appr. | Any vote | ⚠ SHOULD START NOW |
-| 45Q floor | $180/t | $85/t | 🟡 Appr. | Any vote | ⚠ SHOULD START NOW |
-| Carbon credits | ~$300/t | $200/t | 🟡 Appr. | Ongoing | ⚠ SHOULD START NOW |
-| Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | 2032–2035+ | ADEQUATE LEAD TIME |
-| WTI | $71.93/bbl | $52/bbl | 🟢 Far | Not modeled | N/A |
-| DAC cost | ~$450/t | $200/t | 🟢 Far | ~2042 (15% LR) | WAIT |
-| Plant 2 | Pending FID | <$900M | ⚫ No data | Unknown | WAIT |
+| Permian LOE | $7.85/BOE | $7.00/BOE | 🔴 Near | Nexus window opens; closes Oct 2027 | ⚠ CRITICAL GAP |
+| 45Q credit | $180/t | $130/t | 🟡 Appr. | VCM must carry full revenue gap | ⚠ SHOULD START NOW |
+| 45Q floor | $180/t | $85/t | 🟡 Appr. | STRATOS loss-making; triage activates | ⚠ SHOULD START NOW |
+| Carbon credits | ~$300/t | $200/t | 🟡 Appr. | VCM bilateral fails; pivot to CORSIA | ⚠ SHOULD START NOW |
+| Solar LCOE | ~$60/MWh | $30/MWh | 🟡 Appr. | DAC energy ~$80/t; datacenter viable | ADEQUATE LEAD TIME |
+| WTI | $71.93/bbl | $52/bbl | 🟢 Far | LCV needs debt; no FCF for buildout | N/A |
+| DAC cost | ~$450/t | $200/t | 🟢 Far | Industrial CO2 supplier viable at scale | WAIT |
+| Plant 2 | Pending FID | <$900M | ⚫ No data | >30% LR; $200/t in 2034 not 2042 | WAIT |
 
 ---
 
@@ -272,8 +272,9 @@ Proximity: 🟡 (2032–2035+)
 ADEQUATE LEAD TIME
 Start Class VI permit: 2028–2029
 Critical path: 24–36 months
-Watch: Section 232 tariff
-decision — late June 2026
+Miss window: no permit when
+$30/MWh crosses; locked out.
+Watch: Section 232 — late June 2026
 
 </div>
 <div>
@@ -286,6 +287,8 @@ Activate: Day 1 after FID
 Critical path: LR calculation
 (Day 1) → tech licensing
 program (12–18 months)
+Miss window: licensing program
+not ready for first buyers.
 Watch: Jackson (CEO June 1)
 
 </div>
