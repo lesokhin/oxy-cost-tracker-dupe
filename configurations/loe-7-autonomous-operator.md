@@ -4,7 +4,7 @@ trigger:
   factor: permian-loe
   threshold: 7.00
   unit: $/BOE
-  proximity: approaching
+  proximity: near
 
 requires_capabilities:
   - id: nexus-external-product
@@ -65,9 +65,10 @@ it_requires:
       Architectural decision (federated vs isolated vs separate instances)
       must be made in month 0-2 before refactor is committed to.
 
-om_readiness: not-started
+om_readiness: plan-generated
 decision_gate: strategic
 start_transition_by: "2026-Q2"
+plan: operating-model/plans/2026-05-loe-7-autonomous-operator.md
 ---
 
 # License "ruthless operations" stack to other Permian operators
@@ -75,12 +76,12 @@ start_transition_by: "2026-Q2"
 ## Trigger threshold
 **Factor:** Permian LOE
 **Threshold value:** Oxy LOE reaches $7.00/BOE (automation floor)
-**Current proximity:** 🟡 Approaching ($8.11/BOE today)
+**Current proximity:** 🔴 Near ($7.85/BOE Q1 2026; 12% above floor)
 
 ## The cost assumption that breaks
 Oxy's automation program (Nexus, route-less operations, autonomous artificial lift, predictive maintenance) was built as internal infrastructure to reduce its own LOE. The assumption that it is *only* valuable internally breaks when: (a) the system is mature enough that it requires minimal ongoing engineering to operate, (b) the LOE floor is reached internally (so marginal return from further internal deployment is low), and (c) the gap between Oxy's LOE and the Permian Basin average is large enough that other operators have significant willingness to pay for access to the same capability.
 
-The Permian Basin average LOE for independent operators is $10–14/BOE. At $7/BOE Oxy LOE, the gap is $3–7/BOE. At 100,000 BOE/day of production for a mid-sized operator, that represents $110–255M/year in potential savings — substantial willingness to pay for a technology license or managed service.
+The Permian Basin average LOE for independent operators is $10–14/BOE. At $7/BOE Oxy LOE (targeted Q3–Q4 2026 at current trajectory), the gap is $3–7/BOE. At 100,000 BOE/day of production for a mid-sized operator, that represents $110–255M/year in potential savings — substantial willingness to pay for a technology license or managed service.
 
 ## The new configuration
 Oxy commercializes the Nexus platform and the operational methodology ("ruthless operations") as a software-plus-services product offered to other Permian Basin operators. This is a technology licensing and managed services business built on top of an operational capability Oxy already owns. The marginal cost of serving an additional operator is low (software licensing + implementation support); the revenue per operator is meaningful.
@@ -121,7 +122,7 @@ Two reasons. First, Nexus was not mature enough — it was still being built and
 
 | Dependency | Solid / Fragile | Reason |
 |---|---|---|
-| Oxy LOE reaches $7/BOE (validating the system's ceiling) | Solid | 18–24 months at current trajectory |
+| Oxy LOE reaches $7/BOE (validating the system's ceiling) | Solid | Q3–Q4 2026 at current trajectory (~2 quarters); Q1 2026 seasonal uptick ($7.85) does not change underlying trend |
 | Mid-sized Permian operators have persistent LOE problem | Solid | Service cost inflation, labor availability, and well density make this structural |
 | Nexus is productizable (multi-tenant, external API, documented) | Fragile | Internal tools require significant engineering to productize for external sale |
 | Oxy management willing to commercialize internal IP | Fragile | Cultural and strategic question; some operators view operational IP as a competitive asset not to share |
@@ -160,9 +161,9 @@ Nothing is unwound — this configuration adds a revenue line without replacing 
 **Critical path item:** The strategic decision by Oxy leadership to invest in productization. Without an explicit budget allocation and an engineering team assigned to the external product, this configuration cannot start regardless of where LOE lands. The LOE threshold and the productization investment decision are independent — Oxy could reach $7/BOE and still be years away from a launchable product if productization never starts.
 
 ### The readiness gap
-LOE is at $8.11/BOE and approaching the $7/BOE floor within 18–24 months. The productization lead time is also 18–24 months. **These two clocks are running in parallel, which means the productization investment decision needs to be made now if Oxy wants to be in market when the automation floor is reached.** If the decision is deferred until LOE hits $7, Oxy will be 18–24 months late — and will have demonstrated to competitors that the capability is real without yet being able to monetize it. The window between "floor reached" and "competitors notice and respond" is the monetization window, and it requires the product to already exist.
+LOE is at $7.85/BOE (Q1 2026 actual; seasonal uptick from Q4 2025's $7.77). The $7.00/BOE floor is now approximately 2 quarters away (Q3–Q4 2026). The productization lead time is 18–24 months. **The clocks have converged: the floor will be reached before the product can be ready if the investment decision is not made immediately.** If Oxy waits until LOE hits $7 to start productization, the product will not exist until 2028–2029 — 18–24 months after the floor is demonstrated publicly. The window between "floor reached" and "competitors notice and respond" will close well before a launchable product exists. This is the most time-critical operating model decision in the portfolio. The `start_transition_by` date of Q2 2026 has arrived.
 
 ---
 *Created: May 2026*
-*Last updated: May 2026*
+*Last updated: 2026-05-06*
 *Triggered by: Pre-emptive — LOE $7/BOE threshold not yet crossed*

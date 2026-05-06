@@ -70,6 +70,18 @@ upgraded, assets acquired or shed — update the relevant `current/` file:
 - If a service constraint is removed (e.g. Nexus becomes multi-tenant),
   update the relevant field and note why — this may unblock a configuration
 
+## Generated transition plans
+
+| Plan | Configuration | Generated | Urgency |
+|---|---|---|---|
+| [2026-05-loe-7-autonomous-operator.md](2026-05-loe-7-autonomous-operator.md) | LOE $7/BOE → Autonomous ops licensing | 2026-05-06 | ⚠ CRITICAL GAP — decision needed by June 2026 |
+| [2026-05-45q-cut-eor-pivot.md](2026-05-45q-cut-eor-pivot.md) | 45Q <$130 → EOR pivot | 2026-05-06 | ⚠ SHOULD START NOW — contract review immediate |
+| [2026-05-carbon-200-compliance-market-pivot.md](2026-05-carbon-200-compliance-market-pivot.md) | Carbon credit <$200 → Compliance market | 2026-05-06 | ⚠ SHOULD START NOW — CORSIA BD regardless of threshold |
+| [2026-05-45q-85-lcv-triage-and-option-preservation.md](2026-05-45q-85-lcv-triage-and-option-preservation.md) | 45Q <$85 → LCV triage | 2026-05-06 | ⚠ SHOULD START NOW — write playbook now |
+| [2026-05-solar-30-datacenter-colocation.md](2026-05-solar-30-datacenter-colocation.md) | Solar <$30/MWh → Datacenter colocation | 2026-05-06 | ADEQUATE LEAD TIME — Class VI permitting begins 2028–2029 |
+| [2026-05-plant2-30lr-gigascale-buildout.md](2026-05-plant2-30lr-gigascale-buildout.md) | Plant 2 >30% LR → Gigascale buildout | 2026-05-06 | WAIT — pending Plant 2 FID |
+| [2026-05-portfolio-summary.md](2026-05-portfolio-summary.md) | Portfolio-level summary | 2026-05-06 | Single most important decision: Nexus productization by June 2026 |
+
 ## Key constraint to track
 
 `operating-model/current/services.yaml` contains the single most important

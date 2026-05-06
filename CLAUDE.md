@@ -10,6 +10,7 @@ The analytical method is in @framework/analytical-framework.md. Read it before m
 framework/          Analytical method, Oxy business model, threshold registry
 factors/            One file per tracked cost factor, updated with new data
 configurations/     Candidate new business configurations, one per threshold trigger
+simulations/        Python scripts + companion .md files for each quantitative simulation
 operating-model/    Operating Model as Code — current state declarations and transition plans
   current/          Business capabilities, assets, IT capabilities, services, infrastructure
   schema/           YAML schema reference

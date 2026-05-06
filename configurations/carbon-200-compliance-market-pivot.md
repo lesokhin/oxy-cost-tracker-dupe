@@ -3,7 +3,7 @@
 ## Trigger threshold
 **Factor:** Carbon credit pricing (DAC-quality)
 **Threshold value:** <$200/tonne
-**Current proximity:** 🟡 Approaching (~$250–350/tonne bilateral corporate offtake today; Microsoft pause is the leading indicator — no resumption announced as of April 2026; Sylvera Jan 2026 average >$500/tonne but range $125–$1,000/tonne suggests significant dispersion)
+**Current proximity:** 🟡 Approaching (~$250–350/tonne bilateral corporate offtake today; Microsoft pause confirmed still in effect as of May 6, 2026 — no resumption announced; Sylvera Jan 2026 average >$500/tonne but range $125–$1,000/tonne suggests significant dispersion)
 
 ## The cost assumption that breaks
 Oxy's entire carbon credit commercial model assumes that ESG-motivated corporate buyers — acting voluntarily to meet net-zero commitments — will sustain willingness to pay above $200/tonne for permanent, verifiable geological CO2 removal. This is the assumption that breaks at this threshold.
@@ -111,11 +111,13 @@ The carbon credit pricing and trading desk (if Oxy builds one) needs to expand i
 **Critical path item:** CORSIA credit eligibility confirmation for STRATOS-specific credits (geological storage, West Texas geography, specific MRV protocol). ICAO reviews eligible credit standards periodically — confirming eligibility before building the commercial infrastructure is the first step.
 
 ### The readiness gap
-The Microsoft pause (April 2026) is the clearest early warning signal this project has seen for the $200/tonne threshold. VCM is not yet below $200 — the existing Microsoft contract is intact, and Sylvera reports DAC prices still averaging >$500/tonne. But the market's dependence on a single buyer has been exposed. The structural question is not "will VCM fall below $200?" but "how quickly does it recover once a major buyer pauses?"
+The Microsoft pause (April 2026, confirmed ongoing as of May 6, 2026) is the clearest early warning signal this project has seen for the $200/tonne threshold. VCM is not yet below $200 — the existing Microsoft contract is intact, and Sylvera reports DAC prices still averaging >$500/tonne. But the market's dependence on a single buyer has been exposed. The structural question is not "will VCM fall below $200?" but "how quickly does it recover once a major buyer pauses?"
+
+**CORSIA supply gap (May 2026):** A new structural argument for this configuration has emerged. STRATOS is currently one of only two CORSIA-eligible DAC projects (Verra registry). ~46,000 credits are available on Isometric; total CORSIA Phase 1 demand is estimated 146–236 million tonnes. DAC supply is structurally undersupplied for compliance demand — the gap cannot be filled by voluntary buyers alone. CORSIA Phase 1 compliance is due January 2028. This is not a long-run projection; it is a near-term supply constraint. Oxy's position as effectively the only scale DAC supplier with CORSIA eligibility is a genuine market position advantage, not a vague claim. **The CORSIA eligibility review for STRATOS-specific credits and initial airline buyer conversations should begin now** — this is one of the configurations where the supply-demand math supports urgency independent of the VCM pricing signal.
 
 Given the 12–18 month lead time and the 🟡 Approaching proximity, the operating model preparation should begin now — specifically the CORSIA eligibility review and initial government procurement conversations. This is low-cost reconnaissance, not a capital commitment, and it positions Oxy to accelerate if the Microsoft pause extends or broadens to other buyers.
 
 ---
 *Created: 2026-05-03*
-*Last updated: 2026-05-03*
-*Triggered by: Pre-emptive — $200/tonne threshold not yet crossed; Microsoft pause is leading indicator*
+*Last updated: 2026-05-06*
+*Triggered by: Pre-emptive — $200/tonne threshold not yet crossed; Microsoft pause is leading indicator; CORSIA supply gap confirmed*

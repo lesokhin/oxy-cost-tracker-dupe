@@ -18,9 +18,9 @@ This file is the single source of truth for which threshold values matter and wh
 | DAC capture cost (liquid solvent) | ~$450/tonne | $150/tonne (self-financing with credits alone) | Falling | 🟢 Far | May 2026 | Would remove policy dependency |
 | 45Q DAC credit | $180/tonne | $130/tonne (forces full reliance on corporate offtake) | Politically variable | 🟡 Approaching | May 2026 | Legislative proposals circulating at $36–130 range |
 | 45Q DAC credit | $180/tonne | $85/tonne (model structurally loss-making at STRATOS cost) | Politically variable | 🟡 Approaching | May 2026 | Below this, EOR revenue alone cannot bridge gap |
-| Permian LOE | $7.77/BOE | $7.00/BOE (automation floor) | Falling | 🔴 Near | May 2026 | Q4 2025 actual; 11% above floor; Q1 2026 pending May 5 earnings |
-| WTI crude price | ~$100/bbl spot (supply shock); $71.93/bbl Q1 avg | $50/bbl (upstream FCF insufficient to fund LCV) | Variable | 🟢 Far | May 2026 | Hormuz disruption; forward strip ~$79–101/bbl through 2026; Q1 avg more representative baseline |
-| WTI crude price | ~$100/bbl spot (supply shock); $71.93/bbl Q1 avg | $40/bbl (below Permian breakeven; operations stressed) | Variable | 🟢 Far | May 2026 | Strip pricing and OPEC+ signals; UAE exited OPEC May 1 |
+| Permian LOE | $7.85/BOE | $7.00/BOE (automation floor) | Falling | 🔴 Near | May 2026 | Q1 2026 actual ($7.85); seasonal uptick from Q4 2025 $7.77 (Winter Storm Fern + turnarounds); 12% above floor; -13.3% YoY vs. Q1 2025 ($9.05); Q2 recovery expected |
+| WTI crude price | $95.08/bbl close May 6 (supply shock reversing); $71.93/bbl Q1 avg | $50/bbl (upstream FCF insufficient to fund LCV) | Variable | 🟢 Far | May 2026 | Iran deal framework announced May 6; WTI closed $95/bbl (-7% on day); Q1 avg ($71.93) still planning baseline; OxyChem sale ($3.1B) strengthens balance sheet |
+| WTI crude price | $95.08/bbl close May 6 (supply shock reversing); $71.93/bbl Q1 avg | $40/bbl (below Permian breakeven; operations stressed) | Variable | 🟢 Far | May 2026 | Hormuz potentially reopening H2 2026; UAE outside OPEC+; both thresholds remain well below any plausible near-term scenario |
 | Solar LCOE (utility-scale US) | ~$60/MWh | $30/MWh (DAC energy cost drops to ~$80/tonne — removes as binding constraint) | Falling | 🟡 Approaching | May 2026 | ~2028–2030 projected; key for Plant 3+ economics |
 | DAC Plant 2 capex | Unknown | <$900M (implies >30% LR on capex — upside scenario) | Pending | ⚫ No data | Pending FID | Single most important near-term data point |
 | Carbon credit pricing (DAC-quality) | ~$250–350/tonne (corporate offtake) | $200/tonne (minimum viable without full 45Q) | Variable | 🟡 Approaching | May 2026 | VCM depth and corporate demand signals |
@@ -30,14 +30,15 @@ This file is the single source of truth for which threshold values matter and wh
 
 For thresholds with associated configurations, current readiness of the required operating model transition:
 
-| Threshold | Configuration | OM Readiness | Lead time needed | Start now? |
-|---|---|---|---|---|
-| DAC <$200/tonne | Industrial CO2 supplier | Not started | 18–24 months | No — threshold ~2032–2037; begin commercial relationship-building ~2029 |
-| Solar <$30/MWh | Datacenter colocation | Not started | 24–30 months | **Revised — threshold now ~2032–2035+; start OM transition ~2029–2030; begin CORSIA-adjacent Class VI permitting ~2028** |
-| Plant 2 >30% LR | Technology licensor | Not started | 12–18 months post-FID | Wait for FID data; start immediately after if LR confirmed. DOE grant restored Apr 2026; Jackson (LCV) becoming CEO June 2026 |
-| 45Q <$130/tonne | EOR pivot | Partially in place | 3–6 months | **Yes — contract review should be underway now** |
-| LOE $7/BOE | Autonomous ops licensing | Not started | 18–24 months | **Yes — threshold imminent (~Q3 2026); productization must start now** |
-| Carbon credit <$200/tonne | Compliance market pivot | Not started | 12–18 months | **Yes — Microsoft pause is leading indicator; CORSIA eligibility review and gov't BD should begin now** |
+| Threshold | Configuration | OM Readiness | Lead time needed | Start now? | Plan |
+|---|---|---|---|---|---|
+| DAC <$200/tonne | Industrial CO2 supplier | Not started | 18–24 months | No — threshold ~2032–2037; begin commercial relationship-building ~2029 | — |
+| Solar <$30/MWh | Datacenter colocation | Not started | 24–30 months | Monitor Section 232 late-June 2026; begin Class VI permitting ~2028–2029 | [2026-05](../operating-model/plans/2026-05-solar-30-datacenter-colocation.md) |
+| Plant 2 >30% LR | Technology licensor | Not started | 12–18 months post-FID | Wait for FID; start immediately after if LR confirmed | [2026-05](../operating-model/plans/2026-05-plant2-30lr-gigascale-buildout.md) |
+| 45Q <$130/tonne | EOR pivot | **Plan generated** | 2 months (contract review); 8–11 months (full) | **Yes — contract review must begin immediately** | [2026-05](../operating-model/plans/2026-05-45q-cut-eor-pivot.md) |
+| 45Q <$85/tonne | LCV triage | Playbook needed | 0 (if playbook ready) | **Yes — write triage playbook now; do not execute** | [2026-05](../operating-model/plans/2026-05-45q-85-lcv-triage-and-option-preservation.md) |
+| LOE $7/BOE | Autonomous ops licensing | **Plan generated** | 18–24 months | **OVERDUE — strategic decision needed by June 2026 or competitive window closes** | [2026-05](../operating-model/plans/2026-05-loe-7-autonomous-operator.md) |
+| Carbon credit <$200/tonne | Compliance market pivot | **Plan generated** | 12 months | **Yes — CORSIA BD and registry work should begin now regardless of threshold** | [2026-05](../operating-model/plans/2026-05-carbon-200-compliance-market-pivot.md) |
 
 ---
 

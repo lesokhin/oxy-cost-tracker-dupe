@@ -9,17 +9,17 @@ LOE is the per-barrel cost of keeping existing wells producing. It is the direct
 **Direction:** Falling (automation program rollout)
 
 ## Current trajectory
-**Latest value:** $7.77/BOE (Q4 2025 reported — from Oxy Q4 2025 earnings press release, Schedule 10, Feb 18, 2026)
+**Latest value:** $7.85/BOE domestic (Q1 2026 actual — Oxy Q1 2026 earnings, May 5, 2026)
 **Full year 2025:** $8.35/BOE average
-**Quarterly progression 2025:** Q1 $9.05 → Q2 $8.55 → Q3 $8.11 → Q4 $7.77
-**Q1 2026 signal:** 8-K filed April 10, 2026 described Q1 2026 LOE as "materially lower per BOE (lowest since 2021)" — no number yet; will be confirmed in Q1 2026 full earnings (May 5, 2026)
-**3-year trend:** Declining approximately $0.40–0.60/BOE per quarter in recent quarters ($0.34/BOE Q3→Q4 2025)
-**Automation coverage:** ~40% of onshore production route-less as of Q2 2025; no updated coverage % in Q4 2025 disclosure
-**Estimated time to $7.00/BOE floor:** ~2 quarters at current rate (~Q2–Q3 2026); significantly faster than prior 18–24 month estimate
+**Quarterly progression:** Q1 2025 $9.05 → Q2 $8.55 → Q3 $8.11 → Q4 $7.77 → Q1 2026 $7.85 (seasonal uptick; best Q1 since 2021; beat Q1 guidance by 5%)
+**Seasonal note:** Q1 2026 is higher than Q4 2025 due to Winter Storm Fern impact and planned turnarounds as expected. Year-over-year comparison (Q1 2025 $9.05 → Q1 2026 $7.85) = -13.3% YoY.
+**3-year trend:** Declining ~$0.60/BOE YoY on a YoY basis; Q-to-Q trend interrupted by seasonal factors in Q1
+**Automation coverage:** ~40% of onshore production route-less as of Q2 2025; no updated coverage % in Q1 2026 disclosure
+**Estimated time to $7.00/BOE floor:** ~2–3 quarters, contingent on Q2 recovery below Q4 2025 level. Seasonal uptick in Q1 does not change the longer-term trajectory.
 
 ## Threshold proximity
 🔴 Near
-*Current value is $7.77/BOE (Q4 2025), approximately 11% above the $7.00/BOE floor. Q1 2026 signal is even lower. At current trajectory, floor could be reached within 2 quarters (~Q3 2026).*
+*Current value is $7.85/BOE (Q1 2026 actual), approximately 12% above the $7.00/BOE floor. Q1 seasonal uptick from Q4 2025's $7.77 as expected (Winter Storm Fern, planned turnarounds). YoY improvement -13.3%. Floor likely reached Q3–Q4 2026 assuming Q2 resumes prior trend.*
 
 ## Data log
 
@@ -35,7 +35,7 @@ LOE is the per-barrel cost of keeping existing wells producing. It is the direct
 | 2025-Q2 | $8.55/BOE | Achieved for 40% automated production | datainsightsmarket.com | actual |
 | 2025-Q3 | $8.11/BOE | Q3 2025 earnings call (lowest since 2021) | Yahoo Finance / Oxy Q3 2025 | actual |
 | 2025-Q4 | $7.77/BOE US domestic; $8.48/BOE total oil & gas | Oxy Q4 2025 earnings press release, Schedule 10 | oxy.com/siteassets/documents/investors/quarterly-earnings/oxy4q25earningspressrelease.pdf (pub. Feb 18, 2026) | actual |
-| 2026-Q1 | Below $7.77/BOE (qualitative) | Oxy 8-K filed April 10, 2026 — described as "materially lower LOE per BOE, lowest since 2021" | SEC EDGAR / stocktitan.net | actual (qualitative — full number pending May 5, 2026 earnings) |
+| 2026-Q1 | $7.85/BOE domestic; $13.30/BOE international; $8.70/BOE total oil & gas blended | Oxy Q1 2026 earnings press release, Schedule 9. Confirmed verbatim from primary source. 5% beat vs. Q1 guidance; "lowest Q1 since 2021"; Gulf of America maintenance timing and higher volumes cited. 8-K April 10 "materially lower" language referenced Q1 guidance, not Q4 actuals. Absolute LOE: $1,118M in Q1 2026 (vs. $1,217M Q1 2025). | oxy.com/siteassets/documents/investors/quarterly-earnings/oxy1q26earningspressrelease.pdf (Schedule 9) | actual |
 | 2026-FY | ~$8.10/BOE full-year guidance (implied: ~4% reduction from FY 2025 average of $8.35/BOE) | Oxy Q4 2025 earnings guidance, Feb 18–19, 2026 | Oxy Q4 2025 transcript / oxy.com | projection (management guidance) — note: Q1 faces seasonal headwinds (Winter Storm Fern, planned turnarounds); recovery expected in Q2 |
 
 *Note: Some sources report blended domestic LOE including non-automated assets; the $8.55 figure may reflect the automated subset. Oxy's reported domestic operating and transportation costs were $12.78/BOE in Q1 2025 (includes transport); pure LOE at $8.55 excludes transport and gathering. Use comparable metrics only.*

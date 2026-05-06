@@ -53,7 +53,15 @@ it_requires:
 
 om_readiness: not-started
 decision_gate: operational
-start_transition_by: "2026-Q2"
+start_transition_by: "2028-2029"
+notes: >
+  Solar threshold timeline revised from 2028-2030 to 2032-2035+ due to tariff-driven
+  cost reversals (Section 232 metals, AD/CVD on SE Asian cells). Prior start_transition_by
+  of 2026-Q2 was calibrated to the 2028 projection. With threshold now 2032-2035+,
+  the 24-30 month lead time means the critical path items (Class VI permitting in
+  non-Permian geographies, hyperscaler BD) should begin around 2028-2029, not immediately.
+  CORSIA reconnaissance (Class VI permit in Virginia or Arizona) still warranted as
+  low-cost option-building but not yet the primary urgency it was under the 2028 timeline.
 ---
 
 # Behind-the-meter power and carbon removal bundle for hyperscalers
@@ -61,7 +69,7 @@ start_transition_by: "2026-Q2"
 ## Trigger threshold
 **Factor:** Solar LCOE (utility-scale US)
 **Threshold value:** <$30/MWh
-**Current proximity:** 🟡 Approaching ($60/MWh today; projected 2028–2030)
+**Current proximity:** 🟡 Approaching ($60/MWh today; projected 2032–2035+; prior 2028–2030 projection revised due to tariff-driven cost reversals)
 
 ## The cost assumption that breaks
 Data center operators (Microsoft, Google, Amazon, Meta) face two simultaneous and growing constraints: they need massive quantities of low-cost, reliable power, and they need verified carbon removal to meet net-zero commitments. Currently these are purchased separately — power from utilities or PPAs, carbon credits from offset markets. The assumption that these must be separate purchases breaks when a single provider can offer both from the same physical infrastructure at a cost point that beats the sum of the two separate purchases.
@@ -110,7 +118,7 @@ Oxy is the only entity with both (a) proprietary DAC technology and project deve
 
 | Dependency | Solid / Fragile | Reason |
 |---|---|---|
-| Solar LCOE reaches <$30/MWh | Solid | Directionally certain; timing uncertain (2028–2030 projected) |
+| Solar LCOE reaches <$30/MWh | Mixed | Directionally likely but timing now 2032–2035+ (revised from 2028–2030); Section 232 polysilicon tariffs (decision pending late June 2026) and persistent AD/CVD stack are the current uncertainty; IEEPA tariffs voided Feb 2026 (partial relief) |
 | Holocene energy intensity reduction (<1,800 kWh/tonne) | Fragile | No public performance data; critical for cost economics |
 | Hyperscaler demand for long-term contracted DAC removal | Solid | All major hyperscalers have public removal commitments; demand is structural |
 | Data center siting near viable CO2 sequestration geology | Mixed | Texas (good geology) and Virginia (data center hub, poor local geology) are the key test cases |
@@ -154,9 +162,15 @@ DAC plant siting criteria expand beyond Permian Basin geology. The current site 
 **Critical path item:** Class VI permit secured in at least one non-Permian data center geography. Without this, Oxy cannot credibly offer the configuration to hyperscalers — they need confirmed sequestration before committing to a 15-year contract.
 
 ### The readiness gap
-Solar is projected to reach $30/MWh around 2028 — approximately 24 months from now. The minimum lead time is 24–30 months. **This threshold is approaching fast enough that the operating model transition should start now.** Specifically: Class VI permitting applications in Virginia or Arizona should be filed in 2026; hyperscaler BD conversations should begin in 2026 to map requirements before contracts are needed. If Oxy waits until solar hits $30/MWh to start building the operating model, it will be 2–3 years late to a window that may last only 2–3 years before competitors assemble comparable capabilities.
+**Timeline revision (May 2026):** The solar $30/MWh threshold has been revised from 2028–2030 to 2032–2035+ due to sustained tariff-driven cost reversals (Section 232 metal tariffs, AD/CVD on SE Asian cells, Section 232 polysilicon investigation pending). IEEPA tariffs were voided (Feb 2026) providing partial relief, but remaining tariff stack keeps cost pressure elevated. The prior urgency framing ("start operating model transition now — threshold 24 months away") no longer applies.
+
+Revised posture: The 24–30 month lead time for Class VI permitting outside the Permian and hyperscaler BD means the operating model transition should begin around 2028–2029, not immediately. The one exception is CORSIA eligibility reconnaissance (confirming that STRATOS credits qualify for aviation compliance buyers) — this is a low-cost option-building activity that should continue regardless of solar timeline.
+
+**Hyperscaler demand watch point:** The Microsoft carbon removal pause (April 2026, still in effect) reduces near-term hyperscaler demand urgency slightly. However, the long-term structural demand (Microsoft/Google/Amazon removal commitments) is unchanged — the pause is capital allocation behavior, not a revision to net-zero commitments. Hyperscaler BD engagement should begin as a light-touch relationship program in 2026–2027, intensifying as the solar threshold approaches in 2029–2030.
+
+If Section 232 polysilicon tariffs are **not enacted** (presidential decision by late June 2026) and EIA's 43.4 GWdc 2026 deployment forecast materializes, the learning-curve decline could resume — potentially pulling the timeline back toward 2030. Watch the late-June 2026 Section 232 decision as a lead indicator for whether to revise this timeline again.
 
 ---
 *Created: May 2026*
-*Last updated: May 2026*
+*Last updated: 2026-05-06*
 *Triggered by: Pre-emptive — solar $30/MWh threshold not yet crossed*

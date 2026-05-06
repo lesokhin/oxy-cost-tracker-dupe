@@ -36,9 +36,10 @@ it_requires:
       it is the critical path item and must be completed before a 45Q cut occurs.
       Once the playbook exists, execution of the pivot takes weeks not months.
 
-om_readiness: partially-in-place
+om_readiness: plan-generated
 decision_gate: none
 start_transition_by: "immediate"
+plan: operating-model/plans/2026-05-45q-cut-eor-pivot.md
 notes: >
   45Q proposals at $36-130/tonne are actively circulating. The offtake contract
   legal review (2-month task) should already be underway. This is the only
